@@ -86,8 +86,8 @@
   },
   "Flexible Packaging Association|Student Flexible Packaging Design Challenge": {
     "result": "rejected",
-    "reason": "2026 edition confirmed but fee, eligibility and 2027 dates not found; recheck flexpack.org",
-    "date": "2026-11-08"
+    "reason": "2026 concluded; organizer says 2027 details 'Winter of 2026'; no fee shown yet; recheck flexpack.org",
+    "date": "2026-11-30"
   },
   "Downtown Council of Kansas City|Art in the Loop": {
     "result": "rejected",
@@ -156,8 +156,8 @@
   },
   "WPO|WorldStar Student Awards": {
     "result": "rejected",
-    "reason": "no dates on WPO page; recheck worldstarstudent.org",
-    "date": "2026-11-08"
+    "reason": "entry requires a prior win in a national student packaging award; no US route named; recheck worldstarstudent.org",
+    "date": "2026-11-30"
   },
   "UNL|Open Call for Undergraduate Artists": {
     "result": "rejected",
@@ -683,5 +683,25 @@
     "result": "stale",
     "reason": "organizer page dates have no year; recheck midwestportfolioreview.com",
     "date": "2026-11-23"
+  },
+  "Intergraf|Young Talent Award": {
+    "result": "rejected",
+    "reason": "2027 edition open (Mar 1, 2027) but limited to Intergraf (European) member countries, max age 25",
+    "date": "2026-11-30"
+  },
+  "https://www.cooperhewitt.org/design-competition-how-to-enter/": {
+    "result": "rejected",
+    "reason": "National High School Design Competition; not open to college students",
+    "date": "2026-11-30"
+  },
+  "Elon University|Make Your Mark AI poster competition": {
+    "result": "rejected",
+    "reason": "Elon students only",
+    "date": "2026-11-30"
+  },
+  "ACM DIS|Student Design Competition": {
+    "result": "rejected",
+    "reason": "DIS 2026 SDC closed Feb 27, 2026; no 2027 SDC found; in-person attendance required",
+    "date": "2026-11-30"
   }
 }
