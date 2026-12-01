@@ -59,3 +59,7 @@ One entry per Friday run, newest at the bottom.
 - Suggested: 1 (Swap: Freelance Brand Designer (Marketing), Remote US, $55–80/hr, closes Dec 24; noted 2–4 yrs asked but "open to strong junior candidates").
 - Rejected: 17 (recorded in seen.json). Mostly mid-weight/senior/lead/director, plus outside-US only (UK, Spain, AU, NZ, NL, Milan-only) and 2 non-design roles. .raw Digital Design Internship already on the board.
 - Board published cleanly (Version 193), no conflict.
+
+## 2026-11-30 (Mon, test run started by hand to see whether this task can open the board)
+- WebFetch of the listing page (https://the-brandidentity.com/jobs): **worked**. HTTP 200 on the first try, with no search needed first. Caveat: this ran in the same session as this morning's run, where an extended search had already returned that URL, so a brand-new unattended session may still be blocked until a search surfaces it.
+- 19 roles listed, the same as this morning; all 19 already in seen.json or on the board. Nothing new screened, no suggestions, board not republished.
