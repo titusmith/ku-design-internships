@@ -52,3 +52,10 @@ One entry per Friday run, newest at the bottom.
 - Skipped, not recorded (retry next week): Ibotta Product Design Intern, Denver, Summer 2027, $33.85/hr (good fit for juniors, but only on Built In; no employer page found); Terraboost Media Graphic Designer, Naperville (Built In only); Kansas City Chiefs Graphic Design Seasonal Assistant (Teamwork Online, no term or date); Legends Global Graphic Design Intern, Chicago (year still not stated); Minnesota Star Tribune UX Summer 2027 (5th week, no employer page); Oshkosh, Sporting KC, Gravis (fetch failed).
 - Group A was otherwise quiet: no current design postings found for Hallmark, VML (2027 not yet posted), Callahan, Burns & McDonnell, Evergy, Jack Henry (only Summer 2026), Anheuser-Busch, Build-A-Bear, HLK, Union Pacific, Principal, Strategic America, General Mills, Optum, Carmichael Lynch, Capsule, American Family, Energy BBDO, Havas, Kraft Heinz, Sprout Social, Cummins, LPK, Ologie, Brown-Forman, VI Marketing, Frito-Lay, Cactus.
 - Board published cleanly (Version 177), no conflict. Public index.html unchanged (only queue items added).
+
+## 2026-11-30 (Mon, scheduled weekly check of The Brand Identity board)
+- Job boards: The Brand Identity read successfully for the first time on an unattended run. The 3 standard `search` queries returned no site pages, but one extended search (`"the-brandidentity.com/jobs/roles"`) returned the listing and role pages, after which WebFetch worked. 19 roles listed.
+- Searches: 4 WebSearch. Role pages opened: 4 (Swap, Five Hours, LAND TO LAND, Bellweather).
+- Suggested: 1 (Swap: Freelance Brand Designer (Marketing), Remote US, $55–80/hr, closes Dec 24; noted 2–4 yrs asked but "open to strong junior candidates").
+- Rejected: 17 (recorded in seen.json). Mostly mid-weight/senior/lead/director, plus outside-US only (UK, Spain, AU, NZ, NL, Milan-only) and 2 non-design roles. .raw Digital Design Internship already on the board.
+- Board published cleanly (Version 193), no conflict.
