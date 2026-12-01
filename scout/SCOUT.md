@@ -26,7 +26,7 @@ Every listing counts for duplicate checks, whatever its `status` (`""` = publish
 
 ### Job boards checked every week
 
-Titus asked for these boards to be checked on every run, on top of the rotating watch list. Each entry in `job_boards` gives a `url`, `notes` and `search` queries. Run every one of its `search` queries every week. For boards whose listing page blocks automated reads (TeamWork Online), the search results are the way in: open the job pages they return.
+Titus asked for these boards to be checked on every run, on top of the rotating watch list. Each entry in `job_boards` gives a `url`, `notes` and `search` queries. Run every one of its `search` queries every week, using WebSearch's extended mode for them. Skip any board marked `"own_task": true`: a separate task checks it. For boards whose listing page blocks automated reads (TeamWork Online), the search results are the way in: open the job pages they return.
 
 1. Reach the board through search first. Unattended runs can't open a page that no search has returned, because nobody is there to approve it. Run WebSearch for the board's `search` queries (for example `site:the-brandidentity.com jobs`, and `site:the-brandidentity.com/jobs/roles intern OR junior`). Then WebFetch the listing page, or any role pages, from those results, and get every role on it. If the listing page still can't be opened, screen the role pages that searches return, and say so in the log.
 2. Skip roles that obviously fail before opening them: Mid-weight, Senior, Lead, Director or Creative Director level; non-design roles (strategy, business development, production management); and roles located only outside the United States.
