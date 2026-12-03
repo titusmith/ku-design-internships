@@ -883,5 +883,12 @@
   "decision": "rejected",
   "date": "2026-12-03",
   "reason": "term past (Summer 2026), removed"
+ },
+ "https://the-brandidentity.com/jobs/roles/gmx-group/marketing-project-manager": {
+  "company": "GMX Group",
+  "title": "Marketing Project Manager",
+  "decision": "rejected",
+  "reason": "not design; Brazil",
+  "date": "2026-12-03"
  }
 }
