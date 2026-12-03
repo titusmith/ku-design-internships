@@ -703,5 +703,40 @@
     "result": "rejected",
     "reason": "DIS 2026 SDC closed Feb 27, 2026; no 2027 SDC found; in-person attendance required",
     "date": "2026-11-30"
+  },
+  "https://www.brightoninternationalanimationfestival.com/": {
+    "result": "rejected",
+    "reason": "Best Student Film exists; 2027 late deadlines (Nov 29, Dec 28) only in a Skwigly article without a year; organizer page not confirmed; recheck",
+    "date": "2026-12-03"
+  },
+  "https://animac.paeria.cat/en/news/call-for-entries-animac-2027-submissions-now-open": {
+    "result": "rejected",
+    "reason": "Animac 2027 call closed Oct 20, 2026; student award is Catalan schools only",
+    "date": "2026-12-03"
+  },
+  "https://graphis.com/competition/poster-awards-2027/info": {
+    "result": "rejected",
+    "reason": "professional work only; students not eligible",
+    "date": "2026-12-03"
+  },
+  "https://www.flexpack.org/student-design-challenge": {
+    "result": "stale",
+    "reason": "2026 concluded; 2027 details promised \"Winter of 2026\", not posted yet (2026)",
+    "date": "2026-12-03"
+  },
+  "https://paperboardpackaging.org/student-design-challenge": {
+    "result": "stale",
+    "reason": "already on board; 2027 challenge not posted yet (2026)",
+    "date": "2026-12-03"
+  },
+  "https://atypi.org/2026/11/27/atypi-2027-beijing/": {
+    "result": "suggested",
+    "reason": "date update for atypi-annual-conference (Oct 20–24, 2027, Beijing)",
+    "date": "2026-12-03"
+  },
+  "https://www.webbyawards.com/eligibility-and-guidelines/#31st": {
+    "result": "suggested",
+    "reason": "date update for webby-awards-student (final Dec 18, 2026)",
+    "date": "2026-12-03"
   }
 }
