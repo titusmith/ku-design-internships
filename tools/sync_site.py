@@ -16,7 +16,9 @@ if not m:
     sys.exit("board-data block not found; not syncing")
 d = json.loads(m.group(2))
 before = len(d.get("listings", []))
-d["listings"] = [l for l in d.get("listings", []) if not l.get("status")]
+# Instructor-only fields never go to the public copy (they can hold a submitter's name and email).
+PRIVATE = ("scout_notes", "found_via", "suggested_at")
+d["listings"] = [{k: v for k, v in l.items() if k not in PRIVATE} for l in d.get("listings", []) if not l.get("status")]
 body = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 page = s[:m.start(2)] + body + s[m.end(2):]
 
