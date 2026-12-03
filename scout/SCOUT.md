@@ -34,6 +34,13 @@ Titus asked for these boards to be checked on every run, on top of the rotating 
 4. For `link_url`, use the employer's own posting if the detail page links to one. Otherwise, the board's own detail page for that role is fine. It counts as the specific posting, unlike the aggregators above.
 5. Set `found_via` to name the board, for example `"Found Nov 20 on The Brand Identity jobs board"`.
 
+**When a board's job page won't open** (TeamWork Online often refuses automated reads with a 4xx error), don't skip the lead. Work down this list and stop at the first that works:
+1. **The employer's own hiring site.** Search for the role and team, for example `"Utah Jazz" "Graphic Design Intern" paylocity OR greenhouse OR workday OR careers`. Bigger clubs and venue companies often post the same job on Paylocity, Greenhouse, Workday or their own careers page. If you find it, use that page for the details and as `link_url`.
+2. **Another copy of the posting** on a site you can open, such as Mediabistro, JobsInFootball, career.com, a university job board or Handshake's share preview. Use it for the details, but keep the board's own page (for example the teamworkonline.com URL) as `link_url`. It opens fine for students in a normal browser.
+3. **The search listing itself.** If the search result shows enough (role, organization, place, term or dates, and pay or "unpaid"), draft from it, keeping the board's page as `link_url`.
+
+For options 2 and 3, add a note: `{"level": "note", "text": "Couldn't open the posting page; details are from <where>. Open the link to double-check before approving."}`. All the usual fit rules still apply, so a listing that says unpaid, credit-only, a past term, or 3+ years is still rejected. Make sure it's the current posting: teams repost the same role every season, so check that the dates or year are for an upcoming term, and if the year isn't stated anywhere, add a note saying so.
+
 ## 3. Screen each candidate
 
 Skip a candidate without fetching it if its URL (or company + very similar title) is already in `seen.json` or on the board.
