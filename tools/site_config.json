@@ -3,5 +3,5 @@
  "goatcounter_code": "titusmith",
  "board": "jobs",
  "submit_email": "submit@kansas.design",
- "submit_endpoint": ""
+ "submit_endpoint": "https://ku-board-inbox.iamtitussmith.workers.dev/submit"
 }
