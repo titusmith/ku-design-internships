@@ -1,742 +1,752 @@
 {
-  "Lawrence Arts Center|8x8": {
-    "result": "stale",
-    "reason": "last run 2024",
-    "date": "2026-11-08"
-  },
-  "Oklahoma Christian|Brass Ring Awards": {
-    "result": "stale",
-    "reason": "last evidence 2024",
-    "date": "2026-11-08"
-  },
-  "SILA|Illustration West": {
-    "result": "suggested",
-    "reason": "IW65 (2026) confirmed; card updated from stale",
-    "date": "2026-11-11"
-  },
-  "IxDA|Student Design Charette": {
-    "result": "stale",
-    "reason": "last confirmed 2019",
-    "date": "2026-11-08"
-  },
-  "Firebelly|Camp Firebelly": {
-    "result": "stale",
-    "reason": "no recent evidence",
-    "date": "2026-11-08"
-  },
-  "Adobe|Creative Jam": {
-    "result": "rejected",
-    "reason": "campus-hosted only, no open call",
-    "date": "2026-11-08"
-  },
-  "Show Nebraska": {
-    "result": "rejected",
-    "reason": "limited to Nebraska",
-    "date": "2026-11-08"
-  },
-  "AIGA St. Louis Design Show": {
-    "result": "rejected",
-    "reason": "limited to St. Louis designers",
-    "date": "2026-11-08"
-  },
-  "City of Lawrence|Phoenix Awards artwork": {
-    "result": "rejected",
-    "reason": "professional artist commission",
-    "date": "2026-11-08"
-  },
-  "IxDA|Interaction Awards": {
-    "result": "stale",
-    "reason": "presented 2012–2024, no next edition announced",
-    "date": "2026-11-08"
-  },
-  "Runway|AI Film Festival": {
-    "result": "rejected",
-    "reason": "no student category; professional AI film festival",
-    "date": "2026-11-08"
-  },
-  "AI-only pay-to-enter awards (International AI Award, AI Creativity Awards)": {
-    "result": "rejected",
-    "reason": "low-credibility pay-to-enter; skip unless Titus asks",
-    "date": "2026-11-08"
-  },
-  "https://theinspiredhomeshow.com/awards/gia-student/": {
-    "result": "suggested",
-    "reason": "added to Suggested tab",
-    "date": "2026-11-08"
-  },
-  "https://longevity.stanford.edu/design-challenge/": {
-    "result": "suggested",
-    "reason": "added to Suggested tab",
-    "date": "2026-11-08"
-  },
-  "https://2027.hci.international/submissions.html": {
-    "result": "suggested",
-    "reason": "added to Suggested tab",
-    "date": "2026-11-08"
-  },
-  "https://rotomolding.org/student-design-competition": {
-    "result": "suggested",
-    "reason": "added to Suggested tab",
-    "date": "2026-11-08"
-  },
-  "https://groups.google.com/g/asifa-hollywood-screenings/c/TsLDHFiZpNU": {
-    "result": "suggested",
-    "reason": "added to Suggested tab",
-    "date": "2026-11-08"
-  },
-  "Flexible Packaging Association|Student Flexible Packaging Design Challenge": {
-    "result": "rejected",
-    "reason": "2026 concluded; organizer says 2027 details 'Winter of 2026'; no fee shown yet; recheck flexpack.org",
-    "date": "2026-11-30"
-  },
-  "Downtown Council of Kansas City|Art in the Loop": {
-    "result": "rejected",
-    "reason": "paid public-art commission for local artists; student eligibility unclear",
-    "date": "2026-11-08"
-  },
-  "JAGDA|International Student Poster Award": {
-    "result": "rejected",
-    "reason": "fee and deadline not on organizer pages read (entry site jagda-gakusei.jp unreachable); recheck",
-    "date": "2026-11-08"
-  },
-  "Steelcase|NEXT Student Design Competition": {
-    "result": "rejected",
-    "reason": "2026 registration closed; aimed at interior design",
-    "date": "2026-11-08"
-  },
-  "KC FilmFest|Reel Spirit Competition": {
-    "result": "rejected",
-    "reason": "grades 2-9 only",
-    "date": "2026-11-08"
-  },
-  "KC FilmFest International|Heartland Student Shorts": {
-    "result": "rejected",
-    "reason": "no current call found; recheck in winter",
-    "date": "2026-11-08"
-  },
-  "KC2026|FIFA World Cup KC poster contest": {
-    "result": "rejected",
-    "reason": "one-time contest, finished",
-    "date": "2026-11-08"
-  },
-  "Parade of Hearts KC": {
-    "result": "rejected",
-    "reason": "professional public-art call",
-    "date": "2026-11-08"
-  },
-  "City of Lawrence|Unmistakable Public Art Exhibition": {
-    "result": "rejected",
-    "reason": "professional public art and sculpture call",
-    "date": "2026-11-08"
-  },
-  "Kansas City|18th & Vine mural": {
-    "result": "rejected",
-    "reason": "professional commission",
-    "date": "2026-11-08"
-  },
-  "Desall|Perfume Refill Cap Design": {
-    "result": "rejected",
-    "reason": "single-brand crowdsourcing brief",
-    "date": "2026-11-08"
-  },
-  "SIDA|Better Design Award": {
-    "result": "rejected",
-    "reason": "aggregator only; organizer page not found",
-    "date": "2026-11-08"
-  },
-  "Wichita State|Portfolio Review Day / KCAI National Portfolio Day": {
-    "result": "rejected",
-    "reason": "admissions reviews for high school students",
-    "date": "2026-11-08"
-  },
-  "Omaha Fashion Week student night": {
-    "result": "rejected",
-    "reason": "fashion, out of scope",
-    "date": "2026-11-08"
-  },
-  "WPO|WorldStar Student Awards": {
-    "result": "rejected",
-    "reason": "entry requires a prior win in a national student packaging award; no US route named; recheck worldstarstudent.org",
-    "date": "2026-11-30"
-  },
-  "UNL|Open Call for Undergraduate Artists": {
-    "result": "rejected",
-    "reason": "limited to UNL students",
-    "date": "2026-11-08"
-  },
-  "AIGA DEC|Throughlines Conference": {
-    "result": "rejected",
-    "reason": "educators conference, not a student event",
-    "date": "2026-11-08"
-  },
-  "https://studentpress.org/acp/awards/contest-rules/": {
-    "result": "suggested",
-    "reason": "added to Suggested tab",
-    "date": "2026-11-08"
-  },
-  "Deutsches Studierendenwerk|AI: My Study Buddy poster competition": {
-    "result": "rejected",
-    "reason": "limited to students in Germany",
-    "date": "2026-11-08"
-  },
-  "SFSU|Student AI Awards": {
-    "result": "rejected",
-    "reason": "limited to SFSU students",
-    "date": "2026-11-08"
-  },
-  "HSE|Creative Open / deziiign AI competition": {
-    "result": "rejected",
-    "reason": "Russian university platform; not a fit, credibility unclear",
-    "date": "2026-11-08"
-  },
-  "Artiver AI Art Awards": {
-    "result": "rejected",
-    "reason": "aggregator only; AI-only pay-to-enter",
-    "date": "2026-11-08"
-  },
-  "IIDA|Student Design Competition": {
-    "result": "rejected",
-    "reason": "interior design focus",
-    "date": "2026-11-08"
-  },
-  "Work Design Magazine|NEXT Work Environment Student Competition": {
-    "result": "rejected",
-    "reason": "workplace interior design",
-    "date": "2026-11-08"
-  },
-  "Design Indaba": {
-    "result": "stale",
-    "reason": "no edition after 2020 on organizer site",
-    "date": "2026-11-08"
-  },
-  "Semi Permanent": {
-    "result": "stale",
-    "reason": "latest found 2023",
-    "date": "2026-11-08"
-  },
-  "Kerning": {
-    "result": "stale",
-    "reason": "no edition after ~2019",
-    "date": "2026-11-08"
-  },
-  "TYPO Berlin": {
-    "result": "stale",
-    "reason": "no 2025+ edition",
-    "date": "2026-11-08"
-  },
-  "HOW Design Live": {
-    "result": "stale",
-    "reason": "no 2025+ edition on organizer site",
-    "date": "2026-11-08"
-  },
-  "Weapons of Mass Creation": {
-    "result": "stale",
-    "reason": "only 2010s coverage",
-    "date": "2026-11-08"
-  },
-  "Where Are the Women Designers|conference": {
-    "result": "stale",
-    "reason": "no 2025+ conference",
-    "date": "2026-11-08"
-  },
-  "Spectrum Fantastic Art Live / IlluXCon": {
-    "result": "stale",
-    "reason": "no 2025+ edition confirmed",
-    "date": "2026-11-08"
-  },
-  "DSVC|Pixelpalooza": {
-    "result": "stale",
-    "reason": "no 2025+ edition",
-    "date": "2026-11-08"
-  },
-  "CTN Animation eXpo": {
-    "result": "rejected",
-    "reason": "couldn't confirm on organizer site (blocked); Nov 19–22, 2026 per Visit Burbank; recheck",
-    "date": "2026-11-08"
-  },
-  "IxDA|Interaction conference": {
-    "result": "rejected",
-    "reason": "no 2025+ edition found on ixda.org",
-    "date": "2026-11-08"
-  },
-  "Chaumont Biennale (Le Signe)": {
-    "result": "rejected",
-    "reason": "aggregators only; recheck centrenationaldugraphisme.fr for 2027 student competition",
-    "date": "2026-11-08"
-  },
-  "https://aec.org/design-competition": {
-    "result": "suggested",
-    "reason": "Rick Merluzzi Aluminum Extrusion Design Competition (Student)",
-    "date": "2026-11-09"
-  },
-  "https://wegeprize.squarespace.com/faq": {
-    "result": "suggested",
-    "reason": "Wege Prize",
-    "date": "2026-11-09"
-  },
-  "https://www.paperboardpackaging.org/student-design-challenge": {
-    "result": "suggested",
-    "reason": "Paperboard Packaging Alliance Student Design Challenge",
-    "date": "2026-11-09"
-  },
-  "https://aiccbox.org/news-events/competitions/student-design-competition/": {
-    "result": "suggested",
-    "reason": "AICC / ICPF Student Design Competition",
-    "date": "2026-11-09"
-  },
-  "https://www.pixiv.net/contest/usstudent2025": {
-    "result": "suggested",
-    "reason": "pixiv US Student Illustration Contest",
-    "date": "2026-11-09"
-  },
-  "https://www.resna.org/Events/RESNA-2027-Conference/2027-Student-Design-Challenge": {
-    "result": "suggested",
-    "reason": "RESNA Student Design Challenge",
-    "date": "2026-11-09"
-  },
-  "https://stlorg.squarespace.com/stldesignweek": {
-    "result": "suggested",
-    "reason": "St. Louis Design Week",
-    "date": "2026-11-09"
-  },
-  "https://luma.com/r4wzlr41": {
-    "result": "rejected",
-    "reason": "Protothon UX hackathon: past event, no dates/prizes/rules page",
-    "date": "2026-11-09"
-  },
-  "ThermaLabs|BREEZE Engineering Challenge": {
-    "result": "rejected",
-    "reason": "aggregator only; engineering, no organizer rules page",
-    "date": "2026-11-09"
-  },
-  "BeMyApp/IBM SkillsBuild|AI Builders Challenge North America": {
-    "result": "rejected",
-    "reason": "AI software building, not design",
-    "date": "2026-11-09"
-  },
-  "https://studentcompetitions.com/competitions/autodesk-designathon-2026": {
-    "result": "rejected",
-    "reason": "closed July 2026; no organizer page found",
-    "date": "2026-11-09"
-  },
-  "https://spline.design/hana-challenge": {
-    "result": "rejected",
-    "reason": "one-off Spline x Contra challenge; no year/eligibility, not student-specific",
-    "date": "2026-11-09"
-  },
-  "https://internationalmoldedfiberassociation.growthzoneapp.com/student-competition-2026": {
-    "result": "rejected",
-    "reason": "limited to packaging/paper science programs",
-    "date": "2026-11-09"
-  },
-  "EDPA Midwest|Design Challenge (Carthage College)": {
-    "result": "rejected",
-    "reason": "limited to Carthage College seniors; latest 2024",
-    "date": "2026-11-09"
-  },
-  "Stellantis|Drive for Design": {
-    "result": "rejected",
-    "reason": "not verified on organizer page; aimed at high school",
-    "date": "2026-11-09"
-  },
-  "Wilfrid Laurier|UX Design for Change Challenge": {
-    "result": "stale",
-    "reason": "latest organizer page 2024; likely Canada-only",
-    "date": "2026-11-09"
-  },
-  "https://studentcompetitions.com/competitions/monoline-design-awards-2026": {
-    "result": "rejected",
-    "reason": "aggregator only; organizer page not checked yet",
-    "date": "2026-11-09"
-  },
-  "https://futureroo.umkc.edu/register/designdiscovery26": {
-    "result": "rejected",
-    "reason": "UMKC Design Discovery is pre-college outreach",
-    "date": "2026-11-09"
-  },
-  "Mouser/Tech Briefs|Create the Future Design Contest": {
-    "result": "rejected",
-    "reason": "engineering product contest",
-    "date": "2026-11-09"
-  },
-  "MBMA|Student Design Competition": {
-    "result": "rejected",
-    "reason": "metal building architecture",
-    "date": "2026-11-09"
-  },
-  "NKBA|Student Design Competition": {
-    "result": "rejected",
-    "reason": "kitchen and bath interior design",
-    "date": "2026-11-09"
-  },
-  "cootermag|Global Student Design Challenge 2026": {
-    "result": "rejected",
-    "reason": "aggregator lead only; organizer unclear",
-    "date": "2026-11-09"
-  },
-  "AIGA KC|Design Hotline / Drink and Draw / Character Development": {
-    "result": "rejected",
-    "reason": "one-off professional chapter events",
-    "date": "2026-11-09"
-  },
-  "https://www.port.ac.uk/graduate-show-design-competition-2027": {
-    "result": "rejected",
-    "reason": "University of Portsmouth internal",
-    "date": "2026-11-09"
-  },
-  "TypeParis": {
-    "result": "rejected",
-    "reason": "paid summer type program, not a conference",
-    "date": "2026-11-09"
-  },
-  "https://msuart.submittable.com/submit/346136/glitch-graphic-design-student-competition-2026": {
-    "result": "suggested",
-    "reason": "GLITCH National Student Design Competition (colleague lead)",
-    "date": "2026-11-09"
-  },
-  "https://thedesignkids.org/awards": {
-    "result": "suggested",
-    "reason": "TDK Awards (colleague lead)",
-    "date": "2026-11-09"
-  },
-  "https://www.ai-ap.com/cfe/fees": {
-    "result": "suggested",
-    "reason": "American Illustration (colleague list)",
-    "date": "2026-11-11"
-  },
-  "https://www.infectedbyart.com/contests.asp": {
-    "result": "suggested",
-    "reason": "Infected By Art (colleague list)",
-    "date": "2026-11-11"
-  },
-  "Bologna Children's Book Fair|Illustrators Exhibition": {
-    "result": "suggested",
-    "reason": "colleague list",
-    "date": "2026-11-11"
-  },
-  "https://sxsw.com/deadlines/": {
-    "result": "suggested",
-    "reason": "SXSW animated shorts (colleague list)",
-    "date": "2026-11-11"
-  },
-  "https://lib.ku.edu/libart": {
-    "result": "suggested",
-    "reason": "KU LibArt (colleague list)",
-    "date": "2026-11-11"
-  },
-  "https://film.ku.edu/student-work": {
-    "result": "suggested",
-    "reason": "KU Tensies (colleague list)",
-    "date": "2026-11-11"
-  },
-  "KC Ad Club|Foundation Scholarship": {
-    "result": "rejected",
-    "reason": "scholarship for ad/marketing sophomores-juniors at listed KC schools; no work submission or posted deadline; latest dated 2023-24",
-    "date": "2026-11-11"
-  },
-  "TDC|student competition": {
-    "result": "rejected",
-    "reason": "duplicate: TDC student entries go through Young Ones TDC",
-    "date": "2026-11-11"
-  },
-  "Concept Art Association|Concept Art Awards": {
-    "result": "rejected",
-    "reason": "industry awards; no open student call on organizer page",
-    "date": "2026-11-11"
-  },
-  "AIAS Creators Ball": {
-    "result": "rejected",
-    "reason": "could not identify; ask the professor",
-    "date": "2026-11-11"
-  },
-  "ICON|Motion Commotion": {
-    "result": "rejected",
-    "reason": "screening at ICON (biennial); next ICON14 ~2028",
-    "date": "2026-11-11"
-  },
-  "Collective Arts|Call for Art": {
-    "result": "stale",
-    "reason": "contest not available; last dated Series 25 (2023); $250 one-time, broad license",
-    "date": "2026-11-11"
-  },
-  "AOI|World Illustration Awards": {
-    "result": "rejected",
-    "reason": "organizer site unreachable; 2026 edition seen only via aggregators (closed Feb 17, 2026); recheck",
-    "date": "2026-11-11"
-  },
-  "https://www.nacd.net/student-design-competition": {
-    "result": "suggested",
-    "reason": "NACD Student Design Competition (Jan 31, 2027)",
-    "date": "2026-11-16"
-  },
-  "https://www.formica.com/en-us/campaigns/form-competition": {
-    "result": "suggested",
-    "reason": "Formica FORM Student Innovation Competition (Feb 19, 2027)",
-    "date": "2026-11-16"
-  },
-  "https://asiadesignprize.com/rules": {
-    "result": "suggested",
-    "reason": "Asia Design Prize student entry (Dec 2 / Dec 30, 2026; $185 finalist fee)",
-    "date": "2026-11-16"
-  },
-  "https://www.theiaconference.com/": {
-    "result": "suggested",
-    "reason": "IAC27 Philadelphia, Apr 14-17, 2027",
-    "date": "2026-11-16"
-  },
-  "Graphis|UnMuted 100 Student Edition": {
-    "result": "rejected",
-    "reason": "2026 edition closed Feb 20, 2026; no next edition announced; recheck graphis.com/competition/unmuted-student",
-    "date": "2026-11-16"
-  },
-  "Brighton International Animation Festival": {
-    "result": "rejected",
-    "reason": "has Best Student Film, but organizer page shows no 2027 dates (only Skwigly/FilmFreeway); late deadlines Nov 29 / Dec 28, 2026 per Skwigly; recheck organizer",
-    "date": "2026-11-16"
-  },
-  "London Play Design|Adventure Play Student Design Challenge": {
-    "result": "rejected",
-    "reason": "aggregator lead only; deadline Nov 20, 2026 too soon to verify",
-    "date": "2026-11-16"
-  },
-  "Stanford Doerr|Global Sustainability Challenge": {
-    "result": "rejected",
-    "reason": "aggregator lead; sustainability policy challenge, not design",
-    "date": "2026-11-16"
-  },
-  "Iowa State VRAC|Usabilithon": {
-    "result": "rejected",
-    "reason": "campus-run UX hackathon; not checked for open eligibility",
-    "date": "2026-11-16"
-  },
-  "https://rgd.ca/articles/enter-the-rgds-2027-branding-awards": {
-    "result": "suggested",
-    "reason": "RGD Branding Awards 2027 (Titus's link); student division; Dec 14 / Jan 15 / Jan 29",
-    "date": "2026-11-19"
-  },
-  "https://www.kansascityartistscoalition.org/store/p/sketchbook-project": {
-    "result": "suggested",
-    "reason": "KCAC Sketchbook Project 2027, $20, sign up by Apr 17",
-    "date": "2026-11-23"
-  },
-  "https://nwa.aiga.org/?p=32960": {
-    "result": "suggested",
-    "reason": "AIGA NWA Under Review portfolio review; 2026 10th edition, 2027 est.",
-    "date": "2026-11-23"
-  },
-  "https://filmfreeway.com/AnimexAwards": {
-    "result": "suggested",
-    "reason": "Animex Screen student film festival; free; 2027 est. Aug 27",
-    "date": "2026-11-23"
-  },
-  "https://www.glasanimation.com/submit": {
-    "result": "suggested",
-    "reason": "GLAS Undergraduate Shorts; 2026 cycle, next dates TBA",
-    "date": "2026-11-23"
-  },
-  "https://snd.org/snd-challenge/": {
-    "result": "suggested",
-    "reason": "SND Challenge mentorship; free; deadline not posted",
-    "date": "2026-11-23"
-  },
-  "TDC|Type Drives Commerce conference": {
-    "result": "rejected",
-    "reason": "no 2027 edition or student rate yet",
-    "date": "2026-11-23"
-  },
-  "Johnson County Election Office|I Voted Sticker Design Contest": {
-    "result": "rejected",
-    "reason": "county residents only",
-    "date": "2026-11-23"
-  },
-  "KCAC|Central States Regional Juried Exhibition": {
-    "result": "rejected",
-    "reason": "fine-art call; closed, next not dated",
-    "date": "2026-11-23"
-  },
-  "KCAC|Screen // Seen": {
-    "result": "rejected",
-    "reason": "2026 closed, no next dates",
-    "date": "2026-11-23"
-  },
-  "KCAC|Crit Nite": {
-    "result": "rejected",
-    "reason": "general artist critique, 2027 not dated",
-    "date": "2026-11-23"
-  },
-  "KCAC|Art For All": {
-    "result": "rejected",
-    "reason": "members only",
-    "date": "2026-11-23"
-  },
-  "KCAC|2028 Exhibition Series": {
-    "result": "rejected",
-    "reason": "professional exhibition proposals",
-    "date": "2026-11-23"
-  },
-  "Spencer Museum + Charlotte Street|Rocket Grants": {
-    "result": "rejected",
-    "reason": "professional artist grants",
-    "date": "2026-11-23"
-  },
-  "Lawrence|Art in the Park": {
-    "result": "rejected",
-    "reason": "vendor fair",
-    "date": "2026-11-23"
-  },
-  "Spark Animation (Vancouver)": {
-    "result": "rejected",
-    "reason": "organizer page not confirmed",
-    "date": "2026-11-23"
-  },
-  "Siemens + Sony|Immersive Design Challenge": {
-    "result": "rejected",
-    "reason": "official site unreachable; 2027 edition unconfirmed; XR/engineering focus; recheck",
-    "date": "2026-11-23"
-  },
-  "https://www.hackster.io/contests/autodesk-university-2027-product/faq": {
-    "result": "rejected",
-    "reason": "electronics hardware contest, not student-specific",
-    "date": "2026-11-23"
-  },
-  "Adobe|MAX Creativity Awards (Young Creator)": {
-    "result": "rejected",
-    "reason": "2026 closed, no prizes/rules shown; recheck summer 2027",
-    "date": "2026-11-23"
-  },
-  "Certiport|Adobe Certified Professional Championship": {
-    "result": "rejected",
-    "reason": "requires paid exam; high-school skew",
-    "date": "2026-11-23"
-  },
-  "https://studentcompetitions.com/competitions/logo-design-competition": {
-    "result": "rejected",
-    "reason": "aggregator-only spec work",
-    "date": "2026-11-23"
-  },
-  "https://studentcompetitions.com/competitions/aitonft-founding-creator-challenge": {
-    "result": "rejected",
-    "reason": "non-cash prizes",
-    "date": "2026-11-23"
-  },
-  "https://studentcompetitions.com/competitions/migoo-video-challenge-2026": {
-    "result": "rejected",
-    "reason": "aggregator-only, closes Nov 29",
-    "date": "2026-11-23"
-  },
-  "International Awards Associate|French/NYX/Tokyo Design Awards": {
-    "result": "rejected",
-    "reason": "pay-to-enter award mills",
-    "date": "2026-11-23"
-  },
-  "Animayo|International Poster Competition": {
-    "result": "rejected",
-    "reason": "aggregator lead only; organizer page unchecked; recheck",
-    "date": "2026-11-23"
-  },
-  "Figma Friends|local designathons": {
-    "result": "rejected",
-    "reason": "campus/city events",
-    "date": "2026-11-23"
-  },
-  "ASU|UX Spark": {
-    "result": "rejected",
-    "reason": "ASU only",
-    "date": "2026-11-23"
-  },
-  "NIH|DEBUT Challenge": {
-    "result": "rejected",
-    "reason": "biomedical engineering",
-    "date": "2026-11-23"
-  },
-  "RGD|Student Awards": {
-    "result": "rejected",
-    "reason": "Canada-enrolled students only",
-    "date": "2026-11-23"
-  },
-  "Television Academy Foundation|College Television Awards": {
-    "result": "rejected",
-    "reason": "46th cycle closed Oct 15, 2026; recheck Sept 2027",
-    "date": "2026-11-23"
-  },
-  "Hiiibrand|Hiiibrand Awards": {
-    "result": "rejected",
-    "reason": "2026 closed; organizer page blocked; recheck spring 2027",
-    "date": "2026-11-23"
-  },
-  "ADI Design Museum|DBEW Award": {
-    "result": "rejected",
-    "reason": "organizer site unchecked; educator-student joint entry",
-    "date": "2026-11-23"
-  },
-  "ACM CHI|Student Design Competition": {
-    "result": "rejected",
-    "reason": "CHI 2027 lists no SDC",
-    "date": "2026-11-23"
-  },
-  "Anthology Magazine|Creative Competitions": {
-    "result": "rejected",
-    "reason": "general art/writing contest",
-    "date": "2026-11-23"
-  },
-  "AIGA Midwest|OPE! Midwest Virtual Portfolio Review": {
-    "result": "stale",
-    "reason": "organizer page dates have no year; recheck midwestportfolioreview.com",
-    "date": "2026-11-23"
-  },
-  "Intergraf|Young Talent Award": {
-    "result": "rejected",
-    "reason": "2027 edition open (Mar 1, 2027) but limited to Intergraf (European) member countries, max age 25",
-    "date": "2026-11-30"
-  },
-  "https://www.cooperhewitt.org/design-competition-how-to-enter/": {
-    "result": "rejected",
-    "reason": "National High School Design Competition; not open to college students",
-    "date": "2026-11-30"
-  },
-  "Elon University|Make Your Mark AI poster competition": {
-    "result": "rejected",
-    "reason": "Elon students only",
-    "date": "2026-11-30"
-  },
-  "ACM DIS|Student Design Competition": {
-    "result": "rejected",
-    "reason": "DIS 2026 SDC closed Feb 27, 2026; no 2027 SDC found; in-person attendance required",
-    "date": "2026-11-30"
-  },
-  "https://www.brightoninternationalanimationfestival.com/": {
-    "result": "rejected",
-    "reason": "Best Student Film exists; 2027 late deadlines (Nov 29, Dec 28) only in a Skwigly article without a year; organizer page not confirmed; recheck",
-    "date": "2026-12-03"
-  },
-  "https://animac.paeria.cat/en/news/call-for-entries-animac-2027-submissions-now-open": {
-    "result": "rejected",
-    "reason": "Animac 2027 call closed Oct 20, 2026; student award is Catalan schools only",
-    "date": "2026-12-03"
-  },
-  "https://graphis.com/competition/poster-awards-2027/info": {
-    "result": "rejected",
-    "reason": "professional work only; students not eligible",
-    "date": "2026-12-03"
-  },
-  "https://www.flexpack.org/student-design-challenge": {
-    "result": "stale",
-    "reason": "2026 concluded; 2027 details promised \"Winter of 2026\", not posted yet (2026)",
-    "date": "2026-12-03"
-  },
-  "https://paperboardpackaging.org/student-design-challenge": {
-    "result": "stale",
-    "reason": "already on board; 2027 challenge not posted yet (2026)",
-    "date": "2026-12-03"
-  },
-  "https://atypi.org/2026/11/27/atypi-2027-beijing/": {
-    "result": "suggested",
-    "reason": "date update for atypi-annual-conference (Oct 20–24, 2027, Beijing)",
-    "date": "2026-12-03"
-  },
-  "https://www.webbyawards.com/eligibility-and-guidelines/#31st": {
-    "result": "suggested",
-    "reason": "date update for webby-awards-student (final Dec 18, 2026)",
-    "date": "2026-12-03"
-  }
+ "Lawrence Arts Center|8x8": {
+  "result": "stale",
+  "reason": "last run 2024",
+  "date": "2026-11-08"
+ },
+ "Oklahoma Christian|Brass Ring Awards": {
+  "result": "stale",
+  "reason": "last evidence 2024",
+  "date": "2026-11-08"
+ },
+ "SILA|Illustration West": {
+  "result": "suggested",
+  "reason": "IW65 (2026) confirmed; card updated from stale",
+  "date": "2026-11-11"
+ },
+ "IxDA|Student Design Charette": {
+  "result": "stale",
+  "reason": "last confirmed 2019",
+  "date": "2026-11-08"
+ },
+ "Firebelly|Camp Firebelly": {
+  "result": "stale",
+  "reason": "no recent evidence",
+  "date": "2026-11-08"
+ },
+ "Adobe|Creative Jam": {
+  "result": "rejected",
+  "reason": "campus-hosted only, no open call",
+  "date": "2026-11-08"
+ },
+ "Show Nebraska": {
+  "result": "rejected",
+  "reason": "limited to Nebraska",
+  "date": "2026-11-08"
+ },
+ "AIGA St. Louis Design Show": {
+  "result": "rejected",
+  "reason": "limited to St. Louis designers",
+  "date": "2026-11-08"
+ },
+ "City of Lawrence|Phoenix Awards artwork": {
+  "result": "rejected",
+  "reason": "professional artist commission",
+  "date": "2026-11-08"
+ },
+ "IxDA|Interaction Awards": {
+  "result": "stale",
+  "reason": "presented 2012–2024, no next edition announced",
+  "date": "2026-11-08"
+ },
+ "Runway|AI Film Festival": {
+  "result": "rejected",
+  "reason": "no student category; professional AI film festival",
+  "date": "2026-11-08"
+ },
+ "AI-only pay-to-enter awards (International AI Award, AI Creativity Awards)": {
+  "result": "rejected",
+  "reason": "low-credibility pay-to-enter; skip unless Titus asks",
+  "date": "2026-11-08"
+ },
+ "https://theinspiredhomeshow.com/awards/gia-student/": {
+  "result": "suggested",
+  "reason": "added to Suggested tab",
+  "date": "2026-11-08"
+ },
+ "https://longevity.stanford.edu/design-challenge/": {
+  "result": "suggested",
+  "reason": "added to Suggested tab",
+  "date": "2026-11-08"
+ },
+ "https://2027.hci.international/submissions.html": {
+  "result": "suggested",
+  "reason": "added to Suggested tab",
+  "date": "2026-11-08"
+ },
+ "https://rotomolding.org/student-design-competition": {
+  "result": "suggested",
+  "reason": "added to Suggested tab",
+  "date": "2026-11-08"
+ },
+ "https://groups.google.com/g/asifa-hollywood-screenings/c/TsLDHFiZpNU": {
+  "result": "suggested",
+  "reason": "added to Suggested tab",
+  "date": "2026-11-08"
+ },
+ "Flexible Packaging Association|Student Flexible Packaging Design Challenge": {
+  "result": "rejected",
+  "reason": "2026 concluded; organizer says 2027 details 'Winter of 2026'; no fee shown yet; recheck flexpack.org",
+  "date": "2026-11-30"
+ },
+ "Downtown Council of Kansas City|Art in the Loop": {
+  "result": "rejected",
+  "reason": "paid public-art commission for local artists; student eligibility unclear",
+  "date": "2026-11-08"
+ },
+ "JAGDA|International Student Poster Award": {
+  "result": "rejected",
+  "reason": "fee and deadline not on organizer pages read (entry site jagda-gakusei.jp unreachable); recheck",
+  "date": "2026-11-08"
+ },
+ "Steelcase|NEXT Student Design Competition": {
+  "result": "rejected",
+  "reason": "2026 registration closed; aimed at interior design",
+  "date": "2026-11-08"
+ },
+ "KC FilmFest|Reel Spirit Competition": {
+  "result": "rejected",
+  "reason": "grades 2-9 only",
+  "date": "2026-11-08"
+ },
+ "KC FilmFest International|Heartland Student Shorts": {
+  "result": "rejected",
+  "reason": "no current call found; recheck in winter",
+  "date": "2026-11-08"
+ },
+ "KC2026|FIFA World Cup KC poster contest": {
+  "result": "rejected",
+  "reason": "one-time contest, finished",
+  "date": "2026-11-08"
+ },
+ "Parade of Hearts KC": {
+  "result": "rejected",
+  "reason": "professional public-art call",
+  "date": "2026-11-08"
+ },
+ "City of Lawrence|Unmistakable Public Art Exhibition": {
+  "result": "rejected",
+  "reason": "professional public art and sculpture call",
+  "date": "2026-11-08"
+ },
+ "Kansas City|18th & Vine mural": {
+  "result": "rejected",
+  "reason": "professional commission",
+  "date": "2026-11-08"
+ },
+ "Desall|Perfume Refill Cap Design": {
+  "result": "rejected",
+  "reason": "single-brand crowdsourcing brief",
+  "date": "2026-11-08"
+ },
+ "SIDA|Better Design Award": {
+  "result": "rejected",
+  "reason": "aggregator only; organizer page not found",
+  "date": "2026-11-08"
+ },
+ "Wichita State|Portfolio Review Day / KCAI National Portfolio Day": {
+  "result": "rejected",
+  "reason": "admissions reviews for high school students",
+  "date": "2026-11-08"
+ },
+ "Omaha Fashion Week student night": {
+  "result": "rejected",
+  "reason": "fashion, out of scope",
+  "date": "2026-11-08"
+ },
+ "WPO|WorldStar Student Awards": {
+  "result": "rejected",
+  "reason": "entry requires a prior win in a national student packaging award; no US route named; recheck worldstarstudent.org",
+  "date": "2026-11-30"
+ },
+ "UNL|Open Call for Undergraduate Artists": {
+  "result": "rejected",
+  "reason": "limited to UNL students",
+  "date": "2026-11-08"
+ },
+ "AIGA DEC|Throughlines Conference": {
+  "result": "rejected",
+  "reason": "educators conference, not a student event",
+  "date": "2026-11-08"
+ },
+ "https://studentpress.org/acp/awards/contest-rules/": {
+  "result": "suggested",
+  "reason": "added to Suggested tab",
+  "date": "2026-11-08"
+ },
+ "Deutsches Studierendenwerk|AI: My Study Buddy poster competition": {
+  "result": "rejected",
+  "reason": "limited to students in Germany",
+  "date": "2026-11-08"
+ },
+ "SFSU|Student AI Awards": {
+  "result": "rejected",
+  "reason": "limited to SFSU students",
+  "date": "2026-11-08"
+ },
+ "HSE|Creative Open / deziiign AI competition": {
+  "result": "rejected",
+  "reason": "Russian university platform; not a fit, credibility unclear",
+  "date": "2026-11-08"
+ },
+ "Artiver AI Art Awards": {
+  "result": "rejected",
+  "reason": "aggregator only; AI-only pay-to-enter",
+  "date": "2026-11-08"
+ },
+ "IIDA|Student Design Competition": {
+  "result": "rejected",
+  "reason": "interior design focus",
+  "date": "2026-11-08"
+ },
+ "Work Design Magazine|NEXT Work Environment Student Competition": {
+  "result": "rejected",
+  "reason": "workplace interior design",
+  "date": "2026-11-08"
+ },
+ "Design Indaba": {
+  "result": "stale",
+  "reason": "no edition after 2020 on organizer site",
+  "date": "2026-11-08"
+ },
+ "Semi Permanent": {
+  "result": "stale",
+  "reason": "latest found 2023",
+  "date": "2026-11-08"
+ },
+ "Kerning": {
+  "result": "stale",
+  "reason": "no edition after ~2019",
+  "date": "2026-11-08"
+ },
+ "TYPO Berlin": {
+  "result": "stale",
+  "reason": "no 2025+ edition",
+  "date": "2026-11-08"
+ },
+ "HOW Design Live": {
+  "result": "stale",
+  "reason": "no 2025+ edition on organizer site",
+  "date": "2026-11-08"
+ },
+ "Weapons of Mass Creation": {
+  "result": "stale",
+  "reason": "only 2010s coverage",
+  "date": "2026-11-08"
+ },
+ "Where Are the Women Designers|conference": {
+  "result": "stale",
+  "reason": "no 2025+ conference",
+  "date": "2026-11-08"
+ },
+ "Spectrum Fantastic Art Live / IlluXCon": {
+  "result": "stale",
+  "reason": "no 2025+ edition confirmed",
+  "date": "2026-11-08"
+ },
+ "DSVC|Pixelpalooza": {
+  "result": "stale",
+  "reason": "no 2025+ edition",
+  "date": "2026-11-08"
+ },
+ "CTN Animation eXpo": {
+  "result": "rejected",
+  "reason": "couldn't confirm on organizer site (blocked); Nov 19–22, 2026 per Visit Burbank; recheck",
+  "date": "2026-11-08"
+ },
+ "IxDA|Interaction conference": {
+  "result": "rejected",
+  "reason": "no 2025+ edition found on ixda.org",
+  "date": "2026-11-08"
+ },
+ "Chaumont Biennale (Le Signe)": {
+  "result": "rejected",
+  "reason": "aggregators only; recheck centrenationaldugraphisme.fr for 2027 student competition",
+  "date": "2026-11-08"
+ },
+ "https://aec.org/design-competition": {
+  "result": "suggested",
+  "reason": "Rick Merluzzi Aluminum Extrusion Design Competition (Student)",
+  "date": "2026-11-09"
+ },
+ "https://wegeprize.squarespace.com/faq": {
+  "result": "suggested",
+  "reason": "Wege Prize",
+  "date": "2026-11-09"
+ },
+ "https://www.paperboardpackaging.org/student-design-challenge": {
+  "result": "suggested",
+  "reason": "Paperboard Packaging Alliance Student Design Challenge",
+  "date": "2026-11-09"
+ },
+ "https://aiccbox.org/news-events/competitions/student-design-competition/": {
+  "result": "suggested",
+  "reason": "AICC / ICPF Student Design Competition",
+  "date": "2026-11-09"
+ },
+ "https://www.pixiv.net/contest/usstudent2025": {
+  "result": "suggested",
+  "reason": "pixiv US Student Illustration Contest",
+  "date": "2026-11-09"
+ },
+ "https://www.resna.org/Events/RESNA-2027-Conference/2027-Student-Design-Challenge": {
+  "result": "suggested",
+  "reason": "RESNA Student Design Challenge",
+  "date": "2026-11-09"
+ },
+ "https://stlorg.squarespace.com/stldesignweek": {
+  "result": "suggested",
+  "reason": "St. Louis Design Week",
+  "date": "2026-11-09"
+ },
+ "https://luma.com/r4wzlr41": {
+  "result": "rejected",
+  "reason": "Protothon UX hackathon: past event, no dates/prizes/rules page",
+  "date": "2026-11-09"
+ },
+ "ThermaLabs|BREEZE Engineering Challenge": {
+  "result": "rejected",
+  "reason": "aggregator only; engineering, no organizer rules page",
+  "date": "2026-11-09"
+ },
+ "BeMyApp/IBM SkillsBuild|AI Builders Challenge North America": {
+  "result": "rejected",
+  "reason": "AI software building, not design",
+  "date": "2026-11-09"
+ },
+ "https://studentcompetitions.com/competitions/autodesk-designathon-2026": {
+  "result": "rejected",
+  "reason": "closed July 2026; no organizer page found",
+  "date": "2026-11-09"
+ },
+ "https://spline.design/hana-challenge": {
+  "result": "rejected",
+  "reason": "one-off Spline x Contra challenge; no year/eligibility, not student-specific",
+  "date": "2026-11-09"
+ },
+ "https://internationalmoldedfiberassociation.growthzoneapp.com/student-competition-2026": {
+  "result": "rejected",
+  "reason": "limited to packaging/paper science programs",
+  "date": "2026-11-09"
+ },
+ "EDPA Midwest|Design Challenge (Carthage College)": {
+  "result": "rejected",
+  "reason": "limited to Carthage College seniors; latest 2024",
+  "date": "2026-11-09"
+ },
+ "Stellantis|Drive for Design": {
+  "result": "rejected",
+  "reason": "not verified on organizer page; aimed at high school",
+  "date": "2026-11-09"
+ },
+ "Wilfrid Laurier|UX Design for Change Challenge": {
+  "result": "stale",
+  "reason": "latest organizer page 2024; likely Canada-only",
+  "date": "2026-11-09"
+ },
+ "https://studentcompetitions.com/competitions/monoline-design-awards-2026": {
+  "result": "rejected",
+  "reason": "aggregator only; organizer page not checked yet",
+  "date": "2026-11-09"
+ },
+ "https://futureroo.umkc.edu/register/designdiscovery26": {
+  "result": "rejected",
+  "reason": "UMKC Design Discovery is pre-college outreach",
+  "date": "2026-11-09"
+ },
+ "Mouser/Tech Briefs|Create the Future Design Contest": {
+  "result": "rejected",
+  "reason": "engineering product contest",
+  "date": "2026-11-09"
+ },
+ "MBMA|Student Design Competition": {
+  "result": "rejected",
+  "reason": "metal building architecture",
+  "date": "2026-11-09"
+ },
+ "NKBA|Student Design Competition": {
+  "result": "rejected",
+  "reason": "kitchen and bath interior design",
+  "date": "2026-11-09"
+ },
+ "cootermag|Global Student Design Challenge 2026": {
+  "result": "rejected",
+  "reason": "aggregator lead only; organizer unclear",
+  "date": "2026-11-09"
+ },
+ "AIGA KC|Design Hotline / Drink and Draw / Character Development": {
+  "result": "rejected",
+  "reason": "one-off professional chapter events",
+  "date": "2026-11-09"
+ },
+ "https://www.port.ac.uk/graduate-show-design-competition-2027": {
+  "result": "rejected",
+  "reason": "University of Portsmouth internal",
+  "date": "2026-11-09"
+ },
+ "TypeParis": {
+  "result": "rejected",
+  "reason": "paid summer type program, not a conference",
+  "date": "2026-11-09"
+ },
+ "https://msuart.submittable.com/submit/346136/glitch-graphic-design-student-competition-2026": {
+  "result": "suggested",
+  "reason": "GLITCH National Student Design Competition (colleague lead)",
+  "date": "2026-11-09"
+ },
+ "https://thedesignkids.org/awards": {
+  "result": "suggested",
+  "reason": "TDK Awards (colleague lead)",
+  "date": "2026-11-09"
+ },
+ "https://www.ai-ap.com/cfe/fees": {
+  "result": "suggested",
+  "reason": "American Illustration (colleague list)",
+  "date": "2026-11-11"
+ },
+ "https://www.infectedbyart.com/contests.asp": {
+  "result": "suggested",
+  "reason": "Infected By Art (colleague list)",
+  "date": "2026-11-11"
+ },
+ "Bologna Children's Book Fair|Illustrators Exhibition": {
+  "result": "suggested",
+  "reason": "colleague list",
+  "date": "2026-11-11"
+ },
+ "https://sxsw.com/deadlines/": {
+  "result": "suggested",
+  "reason": "SXSW animated shorts (colleague list)",
+  "date": "2026-11-11"
+ },
+ "https://lib.ku.edu/libart": {
+  "result": "suggested",
+  "reason": "KU LibArt (colleague list)",
+  "date": "2026-11-11"
+ },
+ "https://film.ku.edu/student-work": {
+  "result": "suggested",
+  "reason": "KU Tensies (colleague list)",
+  "date": "2026-11-11"
+ },
+ "KC Ad Club|Foundation Scholarship": {
+  "result": "rejected",
+  "reason": "scholarship for ad/marketing sophomores-juniors at listed KC schools; no work submission or posted deadline; latest dated 2023-24",
+  "date": "2026-11-11"
+ },
+ "TDC|student competition": {
+  "result": "rejected",
+  "reason": "duplicate: TDC student entries go through Young Ones TDC",
+  "date": "2026-11-11"
+ },
+ "Concept Art Association|Concept Art Awards": {
+  "result": "rejected",
+  "reason": "industry awards; no open student call on organizer page",
+  "date": "2026-11-11"
+ },
+ "AIAS Creators Ball": {
+  "result": "rejected",
+  "reason": "could not identify; ask the professor",
+  "date": "2026-11-11"
+ },
+ "ICON|Motion Commotion": {
+  "result": "rejected",
+  "reason": "screening at ICON (biennial); next ICON14 ~2028",
+  "date": "2026-11-11"
+ },
+ "Collective Arts|Call for Art": {
+  "result": "stale",
+  "reason": "contest not available; last dated Series 25 (2023); $250 one-time, broad license",
+  "date": "2026-11-11"
+ },
+ "AOI|World Illustration Awards": {
+  "result": "rejected",
+  "reason": "organizer site unreachable; 2026 edition seen only via aggregators (closed Feb 17, 2026); recheck",
+  "date": "2026-11-11"
+ },
+ "https://www.nacd.net/student-design-competition": {
+  "result": "suggested",
+  "reason": "NACD Student Design Competition (Jan 31, 2027)",
+  "date": "2026-11-16"
+ },
+ "https://www.formica.com/en-us/campaigns/form-competition": {
+  "result": "suggested",
+  "reason": "Formica FORM Student Innovation Competition (Feb 19, 2027)",
+  "date": "2026-11-16"
+ },
+ "https://asiadesignprize.com/rules": {
+  "result": "suggested",
+  "reason": "Asia Design Prize student entry (Dec 2 / Dec 30, 2026; $185 finalist fee)",
+  "date": "2026-11-16"
+ },
+ "https://www.theiaconference.com/": {
+  "result": "suggested",
+  "reason": "IAC27 Philadelphia, Apr 14-17, 2027",
+  "date": "2026-11-16"
+ },
+ "Graphis|UnMuted 100 Student Edition": {
+  "result": "rejected",
+  "reason": "2026 edition closed Feb 20, 2026; no next edition announced; recheck graphis.com/competition/unmuted-student",
+  "date": "2026-11-16"
+ },
+ "Brighton International Animation Festival": {
+  "result": "rejected",
+  "reason": "has Best Student Film, but organizer page shows no 2027 dates (only Skwigly/FilmFreeway); late deadlines Nov 29 / Dec 28, 2026 per Skwigly; recheck organizer",
+  "date": "2026-11-16"
+ },
+ "London Play Design|Adventure Play Student Design Challenge": {
+  "result": "rejected",
+  "reason": "aggregator lead only; deadline Nov 20, 2026 too soon to verify",
+  "date": "2026-11-16"
+ },
+ "Stanford Doerr|Global Sustainability Challenge": {
+  "result": "rejected",
+  "reason": "aggregator lead; sustainability policy challenge, not design",
+  "date": "2026-11-16"
+ },
+ "Iowa State VRAC|Usabilithon": {
+  "result": "rejected",
+  "reason": "campus-run UX hackathon; not checked for open eligibility",
+  "date": "2026-11-16"
+ },
+ "https://rgd.ca/articles/enter-the-rgds-2027-branding-awards": {
+  "result": "suggested",
+  "reason": "RGD Branding Awards 2027 (Titus's link); student division; Dec 14 / Jan 15 / Jan 29",
+  "date": "2026-11-19"
+ },
+ "https://www.kansascityartistscoalition.org/store/p/sketchbook-project": {
+  "result": "suggested",
+  "reason": "KCAC Sketchbook Project 2027, $20, sign up by Apr 17",
+  "date": "2026-11-23"
+ },
+ "https://nwa.aiga.org/?p=32960": {
+  "result": "suggested",
+  "reason": "AIGA NWA Under Review portfolio review; 2026 10th edition, 2027 est.",
+  "date": "2026-11-23"
+ },
+ "https://filmfreeway.com/AnimexAwards": {
+  "result": "suggested",
+  "reason": "Animex Screen student film festival; free; 2027 est. Aug 27",
+  "date": "2026-11-23"
+ },
+ "https://www.glasanimation.com/submit": {
+  "result": "suggested",
+  "reason": "GLAS Undergraduate Shorts; 2026 cycle, next dates TBA",
+  "date": "2026-11-23"
+ },
+ "https://snd.org/snd-challenge/": {
+  "result": "suggested",
+  "reason": "SND Challenge mentorship; free; deadline not posted",
+  "date": "2026-11-23"
+ },
+ "TDC|Type Drives Commerce conference": {
+  "result": "rejected",
+  "reason": "no 2027 edition or student rate yet",
+  "date": "2026-11-23"
+ },
+ "Johnson County Election Office|I Voted Sticker Design Contest": {
+  "result": "rejected",
+  "reason": "county residents only",
+  "date": "2026-11-23"
+ },
+ "KCAC|Central States Regional Juried Exhibition": {
+  "result": "rejected",
+  "reason": "fine-art call; closed, next not dated",
+  "date": "2026-11-23"
+ },
+ "KCAC|Screen // Seen": {
+  "result": "rejected",
+  "reason": "2026 closed, no next dates",
+  "date": "2026-11-23"
+ },
+ "KCAC|Crit Nite": {
+  "result": "rejected",
+  "reason": "general artist critique, 2027 not dated",
+  "date": "2026-11-23"
+ },
+ "KCAC|Art For All": {
+  "result": "rejected",
+  "reason": "members only",
+  "date": "2026-11-23"
+ },
+ "KCAC|2028 Exhibition Series": {
+  "result": "rejected",
+  "reason": "professional exhibition proposals",
+  "date": "2026-11-23"
+ },
+ "Spencer Museum + Charlotte Street|Rocket Grants": {
+  "result": "rejected",
+  "reason": "professional artist grants",
+  "date": "2026-11-23"
+ },
+ "Lawrence|Art in the Park": {
+  "result": "rejected",
+  "reason": "vendor fair",
+  "date": "2026-11-23"
+ },
+ "Spark Animation (Vancouver)": {
+  "result": "rejected",
+  "reason": "organizer page not confirmed",
+  "date": "2026-11-23"
+ },
+ "Siemens + Sony|Immersive Design Challenge": {
+  "result": "rejected",
+  "reason": "official site unreachable; 2027 edition unconfirmed; XR/engineering focus; recheck",
+  "date": "2026-11-23"
+ },
+ "https://www.hackster.io/contests/autodesk-university-2027-product/faq": {
+  "result": "rejected",
+  "reason": "electronics hardware contest, not student-specific",
+  "date": "2026-11-23"
+ },
+ "Adobe|MAX Creativity Awards (Young Creator)": {
+  "result": "rejected",
+  "reason": "2026 closed, no prizes/rules shown; recheck summer 2027",
+  "date": "2026-11-23"
+ },
+ "Certiport|Adobe Certified Professional Championship": {
+  "result": "rejected",
+  "reason": "requires paid exam; high-school skew",
+  "date": "2026-11-23"
+ },
+ "https://studentcompetitions.com/competitions/logo-design-competition": {
+  "result": "rejected",
+  "reason": "aggregator-only spec work",
+  "date": "2026-11-23"
+ },
+ "https://studentcompetitions.com/competitions/aitonft-founding-creator-challenge": {
+  "result": "rejected",
+  "reason": "non-cash prizes",
+  "date": "2026-11-23"
+ },
+ "https://studentcompetitions.com/competitions/migoo-video-challenge-2026": {
+  "result": "rejected",
+  "reason": "aggregator-only, closes Nov 29",
+  "date": "2026-11-23"
+ },
+ "International Awards Associate|French/NYX/Tokyo Design Awards": {
+  "result": "rejected",
+  "reason": "pay-to-enter award mills",
+  "date": "2026-11-23"
+ },
+ "Animayo|International Poster Competition": {
+  "result": "rejected",
+  "reason": "aggregator lead only; organizer page unchecked; recheck",
+  "date": "2026-11-23"
+ },
+ "Figma Friends|local designathons": {
+  "result": "rejected",
+  "reason": "campus/city events",
+  "date": "2026-11-23"
+ },
+ "ASU|UX Spark": {
+  "result": "rejected",
+  "reason": "ASU only",
+  "date": "2026-11-23"
+ },
+ "NIH|DEBUT Challenge": {
+  "result": "rejected",
+  "reason": "biomedical engineering",
+  "date": "2026-11-23"
+ },
+ "RGD|Student Awards": {
+  "result": "rejected",
+  "reason": "Canada-enrolled students only",
+  "date": "2026-11-23"
+ },
+ "Television Academy Foundation|College Television Awards": {
+  "result": "rejected",
+  "reason": "46th cycle closed Oct 15, 2026; recheck Sept 2027",
+  "date": "2026-11-23"
+ },
+ "Hiiibrand|Hiiibrand Awards": {
+  "result": "rejected",
+  "reason": "2026 closed; organizer page blocked; recheck spring 2027",
+  "date": "2026-11-23"
+ },
+ "ADI Design Museum|DBEW Award": {
+  "result": "rejected",
+  "reason": "organizer site unchecked; educator-student joint entry",
+  "date": "2026-11-23"
+ },
+ "ACM CHI|Student Design Competition": {
+  "result": "rejected",
+  "reason": "CHI 2027 lists no SDC",
+  "date": "2026-11-23"
+ },
+ "Anthology Magazine|Creative Competitions": {
+  "result": "rejected",
+  "reason": "general art/writing contest",
+  "date": "2026-11-23"
+ },
+ "AIGA Midwest|OPE! Midwest Virtual Portfolio Review": {
+  "result": "stale",
+  "reason": "organizer page dates have no year; recheck midwestportfolioreview.com",
+  "date": "2026-11-23"
+ },
+ "Intergraf|Young Talent Award": {
+  "result": "rejected",
+  "reason": "2027 edition open (Mar 1, 2027) but limited to Intergraf (European) member countries, max age 25",
+  "date": "2026-11-30"
+ },
+ "https://www.cooperhewitt.org/design-competition-how-to-enter/": {
+  "result": "rejected",
+  "reason": "National High School Design Competition; not open to college students",
+  "date": "2026-11-30"
+ },
+ "Elon University|Make Your Mark AI poster competition": {
+  "result": "rejected",
+  "reason": "Elon students only",
+  "date": "2026-11-30"
+ },
+ "ACM DIS|Student Design Competition": {
+  "result": "rejected",
+  "reason": "DIS 2026 SDC closed Feb 27, 2026; no 2027 SDC found; in-person attendance required",
+  "date": "2026-11-30"
+ },
+ "https://www.brightoninternationalanimationfestival.com/": {
+  "result": "rejected",
+  "reason": "Best Student Film exists; 2027 late deadlines (Nov 29, Dec 28) only in a Skwigly article without a year; organizer page not confirmed; recheck",
+  "date": "2026-12-03"
+ },
+ "https://animac.paeria.cat/en/news/call-for-entries-animac-2027-submissions-now-open": {
+  "result": "rejected",
+  "reason": "Animac 2027 call closed Oct 20, 2026; student award is Catalan schools only",
+  "date": "2026-12-03"
+ },
+ "https://graphis.com/competition/poster-awards-2027/info": {
+  "result": "rejected",
+  "reason": "professional work only; students not eligible",
+  "date": "2026-12-03"
+ },
+ "https://www.flexpack.org/student-design-challenge": {
+  "result": "stale",
+  "reason": "2026 concluded; 2027 details promised \"Winter of 2026\", not posted yet (2026)",
+  "date": "2026-12-03"
+ },
+ "https://paperboardpackaging.org/student-design-challenge": {
+  "result": "stale",
+  "reason": "already on board; 2027 challenge not posted yet (2026)",
+  "date": "2026-12-03"
+ },
+ "https://atypi.org/2026/11/27/atypi-2027-beijing/": {
+  "result": "suggested",
+  "reason": "date update for atypi-annual-conference (Oct 20–24, 2027, Beijing)",
+  "date": "2026-12-03"
+ },
+ "https://www.webbyawards.com/eligibility-and-guidelines/#31st": {
+  "result": "suggested",
+  "reason": "date update for webby-awards-student (final Dec 18, 2026)",
+  "date": "2026-12-03"
+ },
+ "https://developer.apple.com/swift-student-challenge/": {
+  "result": "suggested",
+  "reason": "2027 update proposed: any Apple platform, individual only, Feb 8–28",
+  "date": "2026-12-03"
+ },
+ "https://stellic.com/pathfinders": {
+  "result": "stale",
+  "reason": "page still shows summer 2026 edition only; no 2027 call yet",
+  "date": "2026-12-03"
+ }
 }

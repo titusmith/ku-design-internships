@@ -111,3 +111,9 @@ One entry per run, newest at the bottom.
 - New suggestions: 0. Rejected 3: Animac 2027 (call closed Oct 20; Catalan-schools student award), Graphis Poster Awards (professional only), Brighton Int'l Animation Festival (2027 late deadlines only in a news article without a year; recheck). 2 stale/not yet posted: FPA flexible packaging 2027, PPA 2027.
 - Searched but already on board: Wege Prize 2027, FORM 2027, iF 2027, GIA 2027, AICC, Graphis New Talent 2027, ITFS 2027 (student deadline was Nov 15, 2026).
 - Problems: WebFetch only through helper agents; organizer pages for most estimated listings still show last cycle. add_repo not used (repo already cloned with push access). No Gmail connector.
+
+## 2026-12-03 (Thu afternoon, third run today: combined scheduled run)
+- Board loaded: 135 listings, 2 proposals still waiting (ATypI 2027, Webby final deadline). Dates were checked this morning, so this run focused on company challenges, which recent runs couldn't open.
+- Company challenges: Swift Student Challenge 2027 confirmed on Apple's page (submissions Feb 8–28, 2027; any Apple platform; individual entries only). Proposed a summary/eligibility update (deadline was already right). Stellic Pathfinders: page still shows only the summer 2026 edition (stale for now). FigBuild 2027: no official page found in search.
+- New suggestions: 0. Searches: 6. Pages: 3 (Apple, 9to5Mac, Stellic).
+- Published Version 143, no conflict.
