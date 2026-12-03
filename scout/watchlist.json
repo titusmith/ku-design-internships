@@ -4,12 +4,12 @@
   {
    "name": "The Brand Identity",
    "url": "https://the-brandidentity.com/jobs",
-   "notes": "Added by Titus on Nov 19, 2026. A global brand/design jobs board: about 20–25 roles at a time, mostly in Europe and mostly mid or senior. Each role shows Level (Intern, Junior, Mid-weight, Senior, Director), location and contract type. Role pages are at /jobs/roles/<company>/<role>, and their Apply button stays on the site. Expect only a handful of US or remote junior and intern roles. Checked by its own Friday 6:32am task ('KU Design Board – Brand Identity Check'), not by the main scout. That task gets in with an extended WebSearch for \"the-brandidentity.com/jobs/roles\" (first worked Nov 30).",
+   "notes": "Added by Titus on Nov 19, 2026. A global brand/design jobs board: about 20–25 roles at a time, mostly in Europe and mostly mid or senior. Each role shows Level (Intern, Junior, Mid-weight, Senior, Director), location and contract type. Role pages are at /jobs/roles/<company>/<role>, and their Apply button stays on the site. Expect only a handful of US or remote junior and intern roles. Reach it with an extended-mode WebSearch for \"the-brandidentity.com/jobs/roles\" (with the quotes) first: that's what lets an unattended run open its pages (first worked Nov 30). Then WebFetch https://the-brandidentity.com/jobs and the role pages. Roles tagged Junior often still ask for 3+ years: check.",
    "search": [
     "\"the-brandidentity.com/jobs/roles\"",
     "\"the-brandidentity.com/jobs\""
    ],
-   "own_task": true
+   "own_task": false
   },
   {
    "name": "TeamWork Online",
