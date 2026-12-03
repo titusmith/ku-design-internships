@@ -67,6 +67,22 @@ if re.fullmatch(r"[a-z0-9-]+", gc or "") and "goatcounter.com/count" not in page
         "</script>\n")
     i = page.rfind("</body>")
     page = page[:i] + clicks + page[i:] if i != -1 else page + clicks
+
+# "Submit a posting" button and form (public copy only). Turned on by setting
+# submit_endpoint in tools/site_config.json; board is "jobs" here.
+try:
+    _cfg = json.load(open(cfg_path, encoding="utf-8"))
+except (FileNotFoundError, ValueError):
+    _cfg = {}
+endpoint = (_cfg.get("submit_endpoint") or "").strip()
+if endpoint.startswith("https://") and "kd-submit-script" not in page:
+    wpath = os.path.join(os.path.dirname(os.path.abspath(__file__)), "submit_widget.html")
+    widget = (open(wpath, encoding="utf-8").read()
+              .replace("{{BOARD}}", _cfg.get("board", "jobs"))
+              .replace("{{ENDPOINT}}", endpoint)
+              .replace("{{EMAIL}}", _cfg.get("submit_email", "submit@kansas.design")))
+    i = page.rfind("</body>")
+    page = page[:i] + widget + "\n" + page[i:] if i != -1 else page + widget
 try:
     old = open(out, encoding="utf-8").read()
 except FileNotFoundError:
