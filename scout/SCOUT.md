@@ -108,9 +108,21 @@ If `index.html` changed, commit and push to `main` with a short message like "Bo
 
 Append to `scout/log.md`: the date, the week's group, the number of searches run, candidates looked at, suggested, and rejected (with the top reasons), and anything that broke.
 
-Then send Titus a short message:
-- "**N new suggestions** are waiting in the Suggested tab (X internships, Y jobs; Z have notes to check)."
-- One line listing them as "Company: Title".
+Then send Titus the review list. This message is emailed to him, and he approves from it, so make it complete:
+- First line: "**N waiting for review** on KU Design Job Leads (X new this run)." Count everything with status `"suggested"`, not just this run's finds.
+- Then the numbered list, exactly as `python3 tools/review.py list jobs <the board file you published>` prints it. Mark this run's new ones with "(new)".
+- Then: "Reply here with **approve all**, **approve 1, 3**, or **dismiss 2**, and it goes live on jobs.kansas.design right away."
 - Anything that went wrong, if relevant.
 
-If there were none, say so in one line.
+If nothing is waiting, say so in one line.
+
+## 8. When Titus replies with decisions
+
+Titus approves from the email instead of the board. He opens this run and replies with something like "approve all", "approve 1, 3, 5", "dismiss 2" or "approve all but 4". The numbers are the ones in your report. If his reply is unclear, ask once in a single short question. Then:
+
+1. Load the board fresh: there may be new edits since your report. Save its `index.html` as a file (the artifact tools' read_file with `paths: ["index.html"]`, or the Artifact tool's read).
+2. Run `python3 tools/review.py list jobs <saved file>`. If its numbering doesn't match your report (for example, Titus already approved something on the board), map his choices by name, not number, and say so.
+3. Run `python3 tools/review.py apply jobs <saved file> <out file> --approve <numbers or all> --dismiss <numbers>`. It changes only the data block, the same way the board's Approve and Dismiss buttons do.
+4. Publish `<out file>` to the board as a new version based on the version you loaded. If the publish is refused because the board changed, start again from step 1.
+5. Update the public site right away, without waiting for the nightly sync: in this repo, run `python3 tools/sync_site.py <out file> index.html`, then commit and push `index.html` ("Board sync: approved N from the scout email").
+6. Reply in one or two lines: what's now live, what was dismissed, and anything still waiting.

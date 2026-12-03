@@ -121,9 +121,21 @@ If there are no changes, skip to step 6.
 
 ## 7. Report
 
-Send Titus a short message:
-- "**N updates and M new entries** are waiting in the Suggested tab on KU Design Competitions."
-- One line listing the new entries as "Name (deadline)".
+Send Titus the review list. This message is emailed to him, and he approves from it, so make it complete:
+- First line: "**N waiting for review** on KU Design Competitions (X new entries and Y date or fee updates this run)." Count everything waiting, not just this run's changes.
+- Then the numbered list, exactly as `python3 tools/review.py list comps <the board file you published>` prints it (run it from the ku-design-internships clone). Mark this run's items with "(new)".
+- Then: "Reply here with **approve all**, **approve 1, 3**, or **dismiss 2**, and it goes live right away."
 - Anything that went wrong, if relevant.
 
-If there were no changes, say so in one line.
+If nothing is waiting, say so in one line.
+
+## 8. When Titus replies with decisions
+
+Titus approves from the email instead of the board. He opens this run and replies with something like "approve all", "approve 1, 3, 5", "dismiss 2" or "approve all but 4". The numbers are the ones in your report. If his reply is unclear, ask once in a single short question. Then:
+
+1. Load the board fresh: there may be new edits since your report. Save its `index.html` as a file (the artifact tools' read_file with `paths: ["index.html"]`, or the Artifact tool's read).
+2. Run `python3 tools/review.py list comps <saved file>`. If its numbering doesn't match your report (for example, Titus already approved something on the board), map his choices by name, not number, and say so.
+3. Run `python3 tools/review.py apply comps <saved file> <out file> --approve <numbers or all> --dismiss <numbers>`. It changes only the data block, the same way the board's Approve and Dismiss buttons do.
+4. Publish `<out file>` to the board as a new version based on the version you loaded. If the publish is refused because the board changed, start again from step 1.
+5. Update the public site right away, without waiting for the nightly sync: attach the repo titusmith/ku-comps with push access (add_repo, access "push") and clone it. In that clone, run `python3 tools/sync_site.py <out file> index.html`, then commit and push ("Board sync: approved N from the scout email").
+6. Reply in one or two lines: what's now live, what was dismissed, and anything still waiting.
