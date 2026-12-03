@@ -262,6 +262,47 @@ footer{border-top:1px solid var(--border);background:var(--ku-gray);color:#A6A6A
 .toast{background:var(--fg);color:var(--bg);border-radius:var(--radius);padding:.75rem 1rem;font-size:.875rem;box-shadow:0 10px 15px -3px rgba(0,0,0,.2)}
 .toast b{display:block}
 .busy{position:fixed;inset:0;z-index:70;display:flex;align-items:center;justify-content:center;background:var(--overlay);color:#fff;gap:.5rem;font-weight:500}
+
+/* Submit-a-posting button and form */
+.kd-fab{position:fixed;right:1.5rem;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));z-index:45;display:inline-flex;align-items:center;gap:.5rem;height:3.25rem;padding:0 1.25rem 0 1rem;border-radius:9999px;border:0;background:var(--secondary,#0049B8);color:var(--secondary-fg,#fff);font:600 .9375rem/1 var(--font,system-ui,sans-serif);box-shadow:0 10px 15px -3px rgba(0,0,0,.2),0 4px 6px -4px rgba(0,0,0,.15);cursor:pointer;transition:transform .15s}
+.kd-fab[hidden]{display:none}
+.kd-fab:hover{transform:scale(1.03)}.kd-fab:active{transform:scale(.97)}
+.kd-fab svg{width:1.25rem;height:1.25rem}
+@media (max-width:480px){.kd-fab span{display:none}.kd-fab{width:3.5rem;height:3.5rem;padding:0;justify-content:center}}
+#fab a.fab{display:none}
+.kd-ov{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;background:var(--overlay,rgba(38,38,38,.6));padding:1rem}
+.kd-dlg{width:100%;max-width:34rem;max-height:90vh;max-height:90dvh;display:flex;flex-direction:column;background:var(--card,#fff);color:var(--fg,#262626);border-radius:var(--radius,.5rem);box-shadow:0 20px 25px -5px rgba(0,0,0,.25);font-family:var(--font,system-ui,sans-serif);font-size:.9375rem;line-height:1.5}
+.kd-head{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--border,#E0E0E0)}
+.kd-head h2{margin:0;font-size:1.125rem;font-weight:700}
+.kd-x{border:0;background:transparent;color:inherit;cursor:pointer;padding:.25rem;border-radius:.375rem;display:inline-flex}
+.kd-x:hover{background:var(--muted,#F0F2F5)}
+.kd-body{padding:1rem 1.25rem;overflow-y:auto}
+.kd-mail{display:flex;gap:.625rem;align-items:flex-start;background:var(--accent,#E6EFFF);color:var(--accent-fg,#0049B8);border-radius:calc(var(--radius,.5rem) - 2px);padding:.75rem .875rem;font-size:.875rem;margin-bottom:1rem}
+.kd-mail svg{flex:none;width:1.125rem;height:1.125rem;margin-top:.1rem}
+.kd-mail a{color:inherit;font-weight:700}
+.kd-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem .875rem}
+.kd-full{grid-column:1/-1}
+@media (max-width:520px){.kd-grid{grid-template-columns:1fr}}
+.kd-f label,.kd-legend{display:block;font-size:.8125rem;font-weight:600;margin-bottom:.3rem}
+.kd-f .kd-opt{font-weight:400;color:var(--muted-fg,#666)}
+.kd-in{width:100%;box-sizing:border-box;border:1px solid var(--border,#E0E0E0);background:var(--bg,#FAFAFA);color:inherit;border-radius:calc(var(--radius,.5rem) - 2px);padding:.5rem .7rem;font:inherit;font-size:.875rem;min-height:2.5rem}
+textarea.kd-in{min-height:5.5rem;resize:vertical}
+.kd-in:focus{outline:2px solid var(--ring,#0049B8);outline-offset:1px}
+.kd-kinds{display:flex;flex-wrap:wrap;gap:.375rem}
+.kd-kinds label{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--border,#E0E0E0);border-radius:9999px;padding:.3rem .8rem;font-size:.875rem;font-weight:500;cursor:pointer;margin:0}
+.kd-kinds input{accent-color:var(--secondary,#0049B8);margin:0}
+.kd-kinds label:has(input:checked){border-color:var(--secondary,#0049B8);background:var(--accent,#E6EFFF);color:var(--accent-fg,#0049B8)}
+.kd-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.kd-foot{display:flex;align-items:center;gap:.75rem;justify-content:space-between;flex-wrap:wrap;padding:.875rem 1.25rem;border-top:1px solid var(--border,#E0E0E0)}
+.kd-note{font-size:.75rem;color:var(--muted-fg,#666);margin:0;flex:1;min-width:12rem}
+.kd-btn{border:0;border-radius:calc(var(--radius,.5rem) - 2px);background:var(--primary,#0049B8);color:var(--primary-fg,#fff);font:600 .875rem/1 var(--font,system-ui,sans-serif);height:2.5rem;padding:0 1.1rem;cursor:pointer}
+.kd-btn:disabled{opacity:.6;cursor:default}
+.kd-err{background:var(--b-rose-bg,#FFE4E6);color:var(--b-rose-fg,#9F1239);border-radius:.375rem;padding:.5rem .75rem;font-size:.875rem;margin-top:.75rem}
+.kd-done{text-align:center;padding:1.5rem .5rem}
+.kd-done svg{width:2.5rem;height:2.5rem;color:var(--b-green-fg,#065F46)}
+.kd-done h3{margin:.5rem 0 .25rem;font-size:1.125rem}
+.kd-done p{margin:0;color:var(--muted-fg,#666);font-size:.875rem}
+@media (prefers-reduced-motion:reduce){.kd-fab{transition:none}}
 </style>
 </head>
 <body>
@@ -1202,72 +1243,8 @@ footer{border-top:1px solid var(--border);background:var(--ku-gray);color:#A6A6A
     });
   }
 })();
-</script>
-<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2255550df5db4e38bcc2ffc087469199"}'></script>
-<script data-goatcounter="https://titusmith.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js"></script>
-<script>
-(function () {
-  var byLink = null;
-  function lookup() {
-    if (byLink) return byLink; byLink = {};
-    try { JSON.parse(document.getElementById('board-data').textContent).listings.forEach(function (l) {
-      if (l.link_url) byLink[l.link_url] = l; if (l.apply_email) byLink['mailto:' + l.apply_email] = l; }); } catch (e) {}
-    return byLink;
-  }
-  document.addEventListener('click', function (e) {
-    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null; if (!a) return;
-    var href = a.getAttribute('href') || '';
-    if (!/^(https?:|mailto:)/i.test(href) || /goatcounter|cloudflareinsights/.test(href)) return;
-    var l = lookup()[href] || lookup()[href.split('?')[0]];
-    if (!l) return;
-    var kind = /^mailto:/i.test(href) ? 'email' : 'posting';
-    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({
-      path: kind + '/' + l.id, title: l.company + ': ' + l.role_title + (kind === 'email' ? ' (email)' : ''), event: true }); } catch (e) {}
-  }, true);
-})();
-</script>
-<!-- Submit-a-posting button and form for the public site (added by tools/sync_site.py). -->
-<style id="kd-submit-style">
-.kd-fab{position:fixed;right:1.5rem;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));z-index:45;display:inline-flex;align-items:center;gap:.5rem;height:3.25rem;padding:0 1.25rem 0 1rem;border-radius:9999px;border:0;background:var(--secondary,#0049B8);color:var(--secondary-fg,#fff);font:600 .9375rem/1 var(--font,system-ui,sans-serif);box-shadow:0 10px 15px -3px rgba(0,0,0,.2),0 4px 6px -4px rgba(0,0,0,.15);cursor:pointer;transition:transform .15s}
-.kd-fab:hover{transform:scale(1.03)}.kd-fab:active{transform:scale(.97)}
-.kd-fab svg{width:1.25rem;height:1.25rem}
-@media (max-width:480px){.kd-fab span{display:none}.kd-fab{width:3.5rem;height:3.5rem;padding:0;justify-content:center}}
-#fab a.fab{display:none}
-.kd-ov{position:fixed;inset:0;z-index:80;display:flex;align-items:center;justify-content:center;background:var(--overlay,rgba(38,38,38,.6));padding:1rem}
-.kd-dlg{width:100%;max-width:34rem;max-height:90vh;max-height:90dvh;display:flex;flex-direction:column;background:var(--card,#fff);color:var(--fg,#262626);border-radius:var(--radius,.5rem);box-shadow:0 20px 25px -5px rgba(0,0,0,.25);font-family:var(--font,system-ui,sans-serif);font-size:.9375rem;line-height:1.5}
-.kd-head{display:flex;align-items:center;justify-content:space-between;padding:1rem 1.25rem;border-bottom:1px solid var(--border,#E0E0E0)}
-.kd-head h2{margin:0;font-size:1.125rem;font-weight:700}
-.kd-x{border:0;background:transparent;color:inherit;cursor:pointer;padding:.25rem;border-radius:.375rem;display:inline-flex}
-.kd-x:hover{background:var(--muted,#F0F2F5)}
-.kd-body{padding:1rem 1.25rem;overflow-y:auto}
-.kd-mail{display:flex;gap:.625rem;align-items:flex-start;background:var(--accent,#E6EFFF);color:var(--accent-fg,#0049B8);border-radius:calc(var(--radius,.5rem) - 2px);padding:.75rem .875rem;font-size:.875rem;margin-bottom:1rem}
-.kd-mail svg{flex:none;width:1.125rem;height:1.125rem;margin-top:.1rem}
-.kd-mail a{color:inherit;font-weight:700}
-.kd-grid{display:grid;grid-template-columns:1fr 1fr;gap:.75rem .875rem}
-.kd-full{grid-column:1/-1}
-@media (max-width:520px){.kd-grid{grid-template-columns:1fr}}
-.kd-f label,.kd-legend{display:block;font-size:.8125rem;font-weight:600;margin-bottom:.3rem}
-.kd-f .kd-opt{font-weight:400;color:var(--muted-fg,#666)}
-.kd-in{width:100%;box-sizing:border-box;border:1px solid var(--border,#E0E0E0);background:var(--bg,#FAFAFA);color:inherit;border-radius:calc(var(--radius,.5rem) - 2px);padding:.5rem .7rem;font:inherit;font-size:.875rem;min-height:2.5rem}
-textarea.kd-in{min-height:5.5rem;resize:vertical}
-.kd-in:focus{outline:2px solid var(--ring,#0049B8);outline-offset:1px}
-.kd-kinds{display:flex;flex-wrap:wrap;gap:.375rem}
-.kd-kinds label{display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--border,#E0E0E0);border-radius:9999px;padding:.3rem .8rem;font-size:.875rem;font-weight:500;cursor:pointer;margin:0}
-.kd-kinds input{accent-color:var(--secondary,#0049B8);margin:0}
-.kd-kinds label:has(input:checked){border-color:var(--secondary,#0049B8);background:var(--accent,#E6EFFF);color:var(--accent-fg,#0049B8)}
-.kd-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-.kd-foot{display:flex;align-items:center;gap:.75rem;justify-content:space-between;flex-wrap:wrap;padding:.875rem 1.25rem;border-top:1px solid var(--border,#E0E0E0)}
-.kd-note{font-size:.75rem;color:var(--muted-fg,#666);margin:0;flex:1;min-width:12rem}
-.kd-btn{border:0;border-radius:calc(var(--radius,.5rem) - 2px);background:var(--primary,#0049B8);color:var(--primary-fg,#fff);font:600 .875rem/1 var(--font,system-ui,sans-serif);height:2.5rem;padding:0 1.1rem;cursor:pointer}
-.kd-btn:disabled{opacity:.6;cursor:default}
-.kd-err{background:var(--b-rose-bg,#FFE4E6);color:var(--b-rose-fg,#9F1239);border-radius:.375rem;padding:.5rem .75rem;font-size:.875rem;margin-top:.75rem}
-.kd-done{text-align:center;padding:1.5rem .5rem}
-.kd-done svg{width:2.5rem;height:2.5rem;color:var(--b-green-fg,#065F46)}
-.kd-done h3{margin:.5rem 0 .25rem;font-size:1.125rem}
-.kd-done p{margin:0;color:var(--muted-fg,#666);font-size:.875rem}
-@media (prefers-reduced-motion:reduce){.kd-fab{transition:none}}
-</style>
-<script id="kd-submit-script">
+
+// Submit-a-posting button and form (students and student view)
 (function () {
   var BOARD = "jobs", ENDPOINT = "https://ku-board-inbox.iamtitussmith.workers.dev/submit", EMAIL = "submit@kansas.design";
   var KINDS = BOARD === "comps" ? ["Competition", "Event", "Internship", "Job"] : ["Internship", "Job", "Competition", "Event"];
@@ -1354,16 +1331,13 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
     if (!body.link && !body.details) { err.textContent = "Add a link or a few details about the posting."; err.hidden = false; return; }
     if (body.link && !/^https?:\/\//i.test(body.link)) body.link = "https://" + body.link;
     btn.disabled = true; btn.textContent = "Sending…";
+    if (window.claude) { done(true); return; }
     fetch(ENDPOINT, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) })
       .then(function (r) { return r.json().catch(function () { return { ok: r.ok }; }); })
       .then(function (res) {
         if (!res || !res.ok) throw new Error((res && res.error) || "");
         try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "submit/" + BOARD, title: "Submitted a posting", event: true }); } catch (e) {}
-        ov.querySelector(".kd-dlg").innerHTML =
-          '<div class="kd-head"><h2 id="kd-t">Submit a posting</h2><button type="button" class="kd-x" data-kd="close" aria-label="Close">' + svg("x") + "</button></div>" +
-          '<div class="kd-body kd-done">' + svg("check") + "<h3>Thanks, it's in!</h3><p>It'll be reviewed before it shows up on the board.</p></div>" +
-          '<div class="kd-foot"><span></span><button type="button" class="kd-btn" data-kd="close">Done</button></div>';
-        var d = ov.querySelector('.kd-foot [data-kd="close"]'); if (d) d.focus();
+        done(false);
       })
       .catch(function (e) {
         btn.disabled = false; btn.textContent = "Send for review";
@@ -1372,11 +1346,52 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
       });
   }
 
-  // Public site only: admins edit on claude.ai, where window.claude exists.
-  function start() { if (!window.claude) fab(); }
+  function done(preview) {
+        ov.querySelector(".kd-dlg").innerHTML =
+          '<div class="kd-head"><h2 id="kd-t">Submit a posting</h2><button type="button" class="kd-x" data-kd="close" aria-label="Close">' + svg("x") + "</button></div>" +
+          '<div class="kd-body kd-done">' + svg("check") + (preview ? "<h3>Preview only</h3><p>This is the student view inside Claude, so nothing was sent. On the public site, this sends the posting to your inbox for review.</p></div>" : "<h3>Thanks, it's in!</h3><p>It'll be reviewed before it shows up on the board.</p></div>") +
+          '<div class="kd-foot"><span></span><button type="button" class="kd-btn" data-kd="close">Done</button></div>';
+        var d = ov.querySelector('.kd-foot [data-kd="close"]'); if (d) d.focus();
+  }
+
+  // Shown to students, and to admins in student view. Hidden in editor view,
+  // which is the only time the board's own "+ Add" button exists.
+  function editorView() { return !!document.querySelector('[data-action="add"]'); }
+  function update() {
+    var ed = editorView(), b = document.getElementById("kd-fab");
+    if (!b && !ed) { fab(); b = document.getElementById("kd-fab"); }
+    if (b) b.hidden = ed;
+    if (ed && ov) close();
+  }
+  function start() {
+    update();
+    try { new MutationObserver(update).observe(document.body, { childList: true, subtree: true }); } catch (e) {}
+  }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
 </script>
-
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "2255550df5db4e38bcc2ffc087469199"}'></script>
+<script data-goatcounter="https://titusmith.goatcounter.com/count" data-goatcounter-settings='{"no_onload": true}' async src="https://gc.zgo.at/count.js"></script>
+<script>
+(function () {
+  var byLink = null;
+  function lookup() {
+    if (byLink) return byLink; byLink = {};
+    try { JSON.parse(document.getElementById('board-data').textContent).listings.forEach(function (l) {
+      if (l.link_url) byLink[l.link_url] = l; if (l.apply_email) byLink['mailto:' + l.apply_email] = l; }); } catch (e) {}
+    return byLink;
+  }
+  document.addEventListener('click', function (e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null; if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (!/^(https?:|mailto:)/i.test(href) || /goatcounter|cloudflareinsights/.test(href)) return;
+    var l = lookup()[href] || lookup()[href.split('?')[0]];
+    if (!l) return;
+    var kind = /^mailto:/i.test(href) ? 'email' : 'posting';
+    try { if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({
+      path: kind + '/' + l.id, title: l.company + ': ' + l.role_title + (kind === 'email' ? ' (email)' : ''), event: true }); } catch (e) {}
+  }, true);
+})();
+</script>
 </body>
 </html>
