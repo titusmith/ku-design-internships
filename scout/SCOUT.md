@@ -16,13 +16,21 @@ Read the artifact with the Artifact tool (`action: "read"`, the URL above). The 
 
 Every listing counts for duplicate checks, whatever its `status` (`""` = published, `"suggested"` = in the queue, `"dismissed"` = Titus said no) and whether it's archived.
 
+### 1b. Tidy up expired postings
+
+Before scouting, archive published listings (status `""`, `archived_at` empty) that have run out:
+- Any listing whose `deadline` date has passed.
+- Full-Time, Part-Time and Freelance listings with a `"Rolling"` deadline whose `created_at` is more than 60 days ago.
+Set `archived_at` and `updated_at` to now. Archiving only hides a listing from students; Titus can restore it from the Archived view. Leave internships with rolling deadlines alone (they run on a term, not a hiring window). Save these changes together with this run's suggestions in step 5 (publish once even if there are no suggestions), and list what you archived in the report as one line per listing, so Titus can restore anything still open.
+
 ## 2. Decide what to check this week
 
 - Check every board in `job_boards` (in `scout/watchlist.json`) every week, as described below.
 - Run every query in `broad_searches`, plus `broad_searches_odd_weeks` when the ISO week number is odd or `broad_searches_even_weeks` when it is even (the overlapping city and applicant-system searches alternate to save usage). Use WebSearch's standard mode for these; switch a query to extended mode only if its standard results come back empty or clearly stale.
 - Check the companies whose `group` matches this week: ISO week number % 4 → 0 = A, 1 = B, 2 = C, 3 = D.
+- Also check every company marked `"repeat": true`, every week, whatever its group. These are employers that post design roles for students again and again. One combined search per 2–3 of them is enough (for example `TikTok OR Figma OR Roblox design intern 2027`). When a company reaches 3 or more listings on the board (counting archived ones), set `"repeat": true` on its watch-list entry, adding the entry if it's missing.
 - To save searches, combine 2–3 companies from the same city into one search, for example `Barkley OR VML OR "Bernstein-Rein" design intern 2027`. Keep it to about 30 searches in total.
-- Use WebSearch to find postings, and WebFetch only on URLs that searches return. Prefer the employer's own posting page (their careers site, Workday, Greenhouse, Lever, Ashby, iCIMS and so on) over aggregators. Aggregators (LinkedIn, Indeed, Built In, Handshake mirrors) are fine as leads, but find the employer's page for the link. If you can't, skip the posting.
+- Use WebSearch to find postings, and WebFetch only on URLs that searches return. Prefer the employer's own posting page (their careers site, Workday, Greenhouse, Lever, Ashby, iCIMS and so on) over aggregators. Aggregators (LinkedIn, Indeed, Built In, Handshake mirrors) are fine as leads, but find the employer's page for the link. If you can't, keep the aggregator link and add a note (see step 3).
 
 ### Job boards checked every week
 
@@ -102,7 +110,9 @@ These come from past runs and from what Titus has dismissed or fixed by hand. Re
 - Sports teams, venues and events: say which season or dates the posting covers, since these roles repeat every year.
 - Unusual demands students should know about up front: nights, weekends and game days; a required on-site relocation; a faith statement; a portfolio due with the application.
 
-**Duplicates.** Before suggesting, check the board's listings, including archived and dismissed ones, for the same company with a similar title, and the same posting under a parent company or a different board's URL. A dismissed item is a "no" from Titus: don't suggest the same posting again.
+**Duplicates.** Before suggesting, check the board's listings, including archived and dismissed ones, for the same company with a similar title, and the same posting under a parent company or a different board's URL. The same job is often copied onto aggregators (LinkedIn, Indeed, Built In, Handshake, ZipRecruiter) and job-board mirrors with a different title format or location string: match on company plus role, not on the link. A dismissed item is a "no" from Titus: don't suggest the same posting again.
+
+**Dead links: reject.** Open the link you plan to use. Reject the posting if it returns an error or "page not found", redirects to a general careers or search page, or shows a sign-in wall with no posting behind it, and you can't find a working page for that same posting elsewhere (the employer's site first, then an aggregator). Record it in `seen.json` as "dead link" so it's skipped next week. Pages that block automated reads (TeamWork Online) aren't dead: use the blocked-page fallback in step 2.
 
 ### Writing it up well
 
@@ -147,7 +157,7 @@ Add at most **15 suggestions** per run, putting Midwest and KC-area postings fir
 
 ## 5. Save to the board
 
-If there are no suggestions, skip to step 6.
+If there are no suggestions and nothing was archived in step 1b, skip to step 6.
 
 1. Append the new listings to `listings`. Write the JSON back into a copy of the saved HTML, replacing only the inside of the `board-data` script tag. Escape `<` as `<`.
 2. Publish that file with the Artifact tool (`url` set to the board URL). The page code must stay exactly as it was; only the data block changes.

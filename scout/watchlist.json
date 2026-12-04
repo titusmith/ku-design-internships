@@ -46,14 +46,16 @@
       "city": "Olathe, KS",
       "kind": "in-house",
       "region": "midwest",
-      "group": "B"
+      "group": "B",
+      "repeat": true
     },
     {
       "name": "Dimensional Innovations",
       "city": "Overland Park, KS",
       "kind": "studio",
       "region": "midwest",
-      "group": "C"
+      "group": "C",
+      "repeat": true
     },
     {
       "name": "Barkley",
@@ -473,7 +475,8 @@
       "city": "Minneapolis, MN",
       "kind": "in-house",
       "region": "midwest",
-      "group": "C"
+      "group": "C",
+      "repeat": true
     },
     {
       "name": "Best Buy",
@@ -1033,7 +1036,8 @@
       "city": "",
       "kind": "in-house",
       "region": "national",
-      "group": "C"
+      "group": "C",
+      "repeat": true
     },
     {
       "name": "Google",
@@ -1047,7 +1051,8 @@
       "city": "",
       "kind": "in-house",
       "region": "national",
-      "group": "A"
+      "group": "A",
+      "repeat": true
     },
     {
       "name": "Amazon",
@@ -1082,7 +1087,8 @@
       "city": "",
       "kind": "in-house",
       "region": "national",
-      "group": "B"
+      "group": "B",
+      "repeat": true
     },
     {
       "name": "DoorDash",
@@ -1201,14 +1207,16 @@
       "city": "",
       "kind": "in-house",
       "region": "national",
-      "group": "C"
+      "group": "C",
+      "repeat": true
     },
     {
       "name": "Stanley Black & Decker",
       "city": "",
       "kind": "in-house",
       "region": "national",
-      "group": "D"
+      "group": "D",
+      "repeat": true
     },
     {
       "name": "Fossil",
