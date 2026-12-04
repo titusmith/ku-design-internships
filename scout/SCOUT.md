@@ -56,7 +56,7 @@ Otherwise, open the posting and decide. The candidate must meet all of these.
 
 **For jobs (Full-Time, Part-Time, Freelance):**
 - It's a design role (same list as above).
-- It needs no more than 2 years of experience. 1–3 years is borderline: include it with a note. 3+ years: skip it.
+- It needs no more than 2 years of experience. 0, 1, 0–2 or 1–2 years (or "up to 2") is fine: suggest it with no experience note, since students' internships and KU roles count and a strong portfolio carries it. 1–3 years or "2+" is borderline: include it with a note. 3+ years: skip it.
 - It doesn't have a Senior, Lead, Manager, Principal, Staff or Director title.
 - It's in the United States, or it's remote and open to people in the US (same notes as for internships), and the deadline hasn't passed.
 
@@ -78,7 +78,8 @@ These come from past runs and from what Titus has dismissed or fixed by hand. Re
 
 **Reject: the experience doesn't match the title.** Go by the requirements, not the title.
 - "Junior", "Entry Level", "Associate" or "Designer I" but asks for 3+ years (3–5, 4–7, 5+): reject.
-- A range starting at 2 (2–4 years): suggest with a note. 1–3 years: suggest with a note. 0–2 years, or "new grads welcome": clean.
+- 0, 1, 0–2 or 1–2 years, "up to 2 years", or "new grads welcome": always fine, with no note about experience. Students' internships and KU jobs count, and employers overlook a year for a strong portfolio.
+- 1–3 years, "2+", or a range starting at 2 (2–4 years): suggest with a note.
 - Senior, Lead, Manager, Principal, Staff, Director or Mid-level in the title: reject even if the years look low.
 
 **Reject: it isn't really design.** Picture the listed duties. If fewer than about half of them produce visual or design work (layouts, graphics, interfaces, illustrations, animation, product forms), reject it.
