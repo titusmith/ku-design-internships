@@ -748,5 +748,15 @@
   "result": "stale",
   "reason": "page still shows summer 2026 edition only; no 2027 call yet",
   "date": "2026-12-03"
+ },
+ "https://chi2027.acm.org/": {
+  "result": "rejected",
+  "reason": "CHI 2027 (Pittsburgh, May 10–14) lists no Student Design Competition; only a Student Research Competition",
+  "date": "2026-12-04"
+ },
+ "https://tei.acm.org/2027/call-for-papers.html": {
+  "result": "rejected",
+  "reason": "TEI 2027 (Jan 24–27) has no Student Design Challenge in its call",
+  "date": "2026-12-04"
  }
 }
