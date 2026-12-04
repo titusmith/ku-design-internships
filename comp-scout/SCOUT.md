@@ -61,7 +61,8 @@ A new **competition** must meet all of these:
 - The one rule above: an official page shows a 2025-or-later edition.
 - Its next deadline is in the future, or the next cycle's dates aren't posted yet.
 - Not already on the board or in `seen.json` (same organizer and a near-identical name, or the same URL ignoring query strings), whatever its status, dismissed included.
-- Entry fee is shown. Fees over $100 per entry are fine but need a note.
+- Entry fee is shown. Fees over $100 per entry are fine, but add a heads-up to the `summary` (see step 4) and a note for Titus.
+- Don't skip a competition because its deadline is close. Students often enter work from recent classes or projects, so a deadline a week or two out is still worth listing as long as it hasn't passed.
 
 **Startup- and company-backed challenges** (like Stellic's Pathfinders, Figma's FigBuild or Apple's Swift Student Challenge) are a priority: Titus considers them a big deal for students. Check every page and search in `company_challenges` each run. They count as competitions and follow the same rules, plus:
 - The company is real and identifiable (a website, a product), and the challenge has its own official page with rules.
@@ -96,7 +97,7 @@ Build a listing with every field above, plus:
 - `deadline`: the next deadline you can confirm. If you can only infer it from last year, use last year's month and day in the coming cycle and set `deadline_est: true`. If unknown, `""`.
 - `last_seen`: the year of the most recent edition you confirmed.
 - `summary`: one to three plain sentences on what it is and why a KU student would care. No hype.
-- Put anything a student must know before entering in the `summary`, not only in `scout_notes`: rights clauses ("Heads up: the rules make every entry the property of …"), hidden costs beyond the entry fee (paid registration if accepted, travel), gated entry (chapter, school nomination, required course or membership), physical shipping, or an unposted deadline. Don't repeat the price; the cost tag shows it.
+- Put anything a student must know before entering in the `summary`, not only in `scout_notes`: rights clauses ("Heads up: the rules make every entry the property of …"), hidden costs beyond the entry fee (paid registration if accepted, travel), gated entry (chapter, school nomination, required course or membership), physical shipping, or an unposted deadline. Don't repeat the price for ordinary fees; the cost tag shows it. When the entry fee is over $100 per entry, end the summary with a heads-up like "Heads up: entry is $150 per piece."
 - Keep `fee` short and lead with the current amount ("$45 per entry", "€50"); give each tier a bare amount ("$20"). The card's cost tag is built from these.
 - `eligibility`, `fee`, `free`, `where` (for local and regional), `tags`.
 - `scout_notes`: anything Titus should check, for example "Fee is high ($150)" or "Open to US students? The rules only mention the UK."
