@@ -19,14 +19,14 @@ Every listing counts for duplicate checks, whatever its `status` (`""` = publish
 ## 2. Decide what to check this week
 
 - Check every board in `job_boards` (in `scout/watchlist.json`) every week, as described below.
-- Run every query in `broad_searches`.
+- Run every query in `broad_searches`, plus `broad_searches_odd_weeks` when the ISO week number is odd or `broad_searches_even_weeks` when it is even (the overlapping city and applicant-system searches alternate to save usage). Use WebSearch's standard mode for these; switch a query to extended mode only if its standard results come back empty or clearly stale.
 - Check the companies whose `group` matches this week: ISO week number % 4 → 0 = A, 1 = B, 2 = C, 3 = D.
 - To save searches, combine 2–3 companies from the same city into one search, for example `Barkley OR VML OR "Bernstein-Rein" design intern 2027`. Keep it to about 30 searches in total.
 - Use WebSearch to find postings, and WebFetch only on URLs that searches return. Prefer the employer's own posting page (their careers site, Workday, Greenhouse, Lever, Ashby, iCIMS and so on) over aggregators. Aggregators (LinkedIn, Indeed, Built In, Handshake mirrors) are fine as leads, but find the employer's page for the link. If you can't, skip the posting.
 
 ### Job boards checked every week
 
-Titus asked for these boards to be checked on every run, on top of the rotating watch list. Each entry in `job_boards` gives a `url`, `notes` and `search` queries. Run every one of its `search` queries every week, using WebSearch's extended mode for them. Skip any board marked `"own_task": true`: a separate task checks it. For boards whose listing page blocks automated reads (TeamWork Online), the search results are the way in: open the job pages they return.
+Titus asked for these boards to be checked on every run, on top of the rotating watch list. Each entry in `job_boards` gives a `url`, `notes` and `search` queries. Run every one of its `search` queries every week. Use extended mode for The Brand Identity's query (standard mode misses it); use standard mode for the others (TeamWork Online), and retry a query in extended mode only if its standard results are empty or clearly stale. Skip any board marked `"own_task": true`: a separate task checks it. For boards whose listing page blocks automated reads (TeamWork Online), the search results are the way in: open the job pages they return.
 
 1. Reach the board through search first. Unattended runs can't open a page that no search has returned, because nobody is there to approve it. Run WebSearch for the board's `search` queries (for example `site:the-brandidentity.com jobs`, and `site:the-brandidentity.com/jobs/roles intern OR junior`). Then WebFetch the listing page, or any role pages, from those results, and get every role on it. If the listing page still can't be opened, screen the role pages that searches return, and say so in the log.
 2. Skip roles that obviously fail before opening them: Mid-weight, Senior, Lead, Director or Creative Director level; non-design roles (strategy, business development, production management); and roles located only outside the United States.

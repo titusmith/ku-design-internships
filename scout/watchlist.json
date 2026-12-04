@@ -27,18 +27,8 @@
   "broad_searches": [
     "graphic design intern summer 2027 Kansas City",
     "UX design intern summer 2027 Kansas City OR Overland Park OR Lawrence",
-    "design intern summer 2027 St. Louis",
-    "design intern summer 2027 Omaha OR Lincoln OR Des Moines",
-    "UX OR product design intern summer 2027 Minneapolis",
-    "graphic design OR brand design intern summer 2027 Chicago",
-    "design intern summer 2027 Denver OR Dallas OR Oklahoma City OR Tulsa",
-    "design intern summer 2027 Milwaukee OR Madison OR Indianapolis",
     "junior graphic designer entry level Kansas City",
     "junior UX designer OR \"associate product designer\" new grad 2027",
-    "junior graphic designer OR \"designer I\" Midwest new grad",
-    "site:job-boards.greenhouse.io design intern 2027",
-    "site:jobs.lever.co design intern 2027",
-    "site:jobs.ashbyhq.com product design intern 2027",
     "illustration OR \"concept art\" intern summer 2027 paid",
     "animation OR \"motion design\" intern summer 2027 -unpaid",
     "\"industrial design\" intern summer 2027 Midwest OR Kansas City OR Chicago OR Minneapolis"
@@ -1304,5 +1294,19 @@
       "region": "national",
       "group": "D"
     }
+  ],
+  "broad_searches_odd_weeks": [
+    "design intern summer 2027 St. Louis",
+    "UX OR product design intern summer 2027 Minneapolis",
+    "design intern summer 2027 Denver OR Dallas OR Oklahoma City OR Tulsa",
+    "junior graphic designer OR \"designer I\" Midwest new grad",
+    "site:job-boards.greenhouse.io design intern 2027"
+  ],
+  "broad_searches_even_weeks": [
+    "design intern summer 2027 Omaha OR Lincoln OR Des Moines",
+    "graphic design OR brand design intern summer 2027 Chicago",
+    "design intern summer 2027 Milwaukee OR Madison OR Indianapolis",
+    "site:jobs.lever.co design intern 2027",
+    "site:jobs.ashbyhq.com product design intern 2027"
   ]
 }
