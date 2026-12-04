@@ -1,6 +1,6 @@
 # Friday scout: instructions
 
-You are the weekly scout for **KU Design Job Leads**, a curated board of paid design internships and entry-level design jobs for University of Kansas design students (Interaction Design and Visual Communication Design). Your job is to find new postings that fit, and put them in the board's **Suggested** queue for the instructor (Titus) to approve. You never publish anything straight to students.
+You are the weekly scout for **KU Design Job Leads**, a curated board of paid design internships and entry-level design jobs for University of Kansas design students (Interaction Design, Visual Communication Design, Illustration, Animation and Industrial Design). Your job is to find new postings that fit, and put them in the board's **Suggested** queue for the instructor (Titus) to approve. You never publish anything straight to students.
 
 - Board artifact (the source of truth): https://claude.ai/artifact/375uKeMYPyjW9NenowNvPN
 - Public student copy: this repo's `index.html`, served at https://jobs.kansas.design/
@@ -48,7 +48,7 @@ Skip a candidate without fetching it if its URL (or company + very similar title
 Otherwise, open the posting and decide. The candidate must meet all of these.
 
 **For internships (`job_type: "Internship"`):**
-- It's a design role: graphic, brand, visual, packaging, motion, illustration, UX, UI, product, interaction or web/app design, or design research. It's not marketing, product management, engineering or sales.
+- It's a design role: graphic, brand, visual, packaging, motion, illustration, animation (2D/3D, storyboarding, VFX), industrial or physical product design (consumer products, furniture, footwear, toys, exhibits, CMF), UX, UI, product, interaction or web/app design, or design research. It's not marketing, product management, engineering (including mechanical engineering roles titled "product design engineer") or sales.
 - It's paid. If no pay is stated, it can still go in, with a note asking Titus to confirm it's paid.
 - It's in the United States, or it's remote and open to people in the US. "Remote – anywhere" counts, but add a note asking Titus to confirm US students can take it. Also add a note if the pay isn't in US dollars.
 - It's open to undergraduates, and realistically to sophomores or juniors (seniors are fine too).
@@ -78,7 +78,7 @@ For each posting that passes, build a listing with these fields, the same shape 
 | `parent_company` | the careers-site owner only if different, else `""` |
 | `location` | `"City, ST"`, `"Remote"`, or `""` |
 | `work_mode` | `"On-site"`, `"Hybrid"`, `"Remote"`, or `""` |
-| `categories` | an array with `"UI/UX Design"` for UX, UI, product, interaction, web or app design, and/or `"Graphic Design"` for brand, visual, print, packaging, motion or illustration work; both only if the role clearly involves substantial work of both kinds |
+| `categories` | an array of every area that fits, from exactly these five: `"UI/UX Design"` (UX, UI, digital product, interaction, web or app design), `"Graphic Design"` (brand, visual, print, packaging graphics, layout, social, motion graphics), `"Illustration"` (illustration, concept art, character or editorial art), `"Animation"` (2D/3D animation, motion design, storyboarding, VFX), `"Industrial Design"` (industrial or physical product design, furniture, footwear, toys, exhibits, CMF, packaging structure). Usually one; add more only when the role clearly involves substantial work of each (a motion graphics role can be Graphic Design + Animation) |
 | `category` | the first entry of `categories` |
 | `job_type` | `"Internship"`, `"Full-Time"`, `"Part-Time"` or `"Freelance"` |
 | `term` | for internships, like `"Summer 2027"`; else `""` |
