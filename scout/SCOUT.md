@@ -66,6 +66,53 @@ Otherwise, open the posting and decide. The candidate must meet all of these.
 
 Anything that clearly fails a rule is rejected. Don't suggest it. Record it in `seen.json` as rejected with a one-phrase reason, so next week skips it.
 
+### Judgment calls: reject, note, or let through
+
+These come from past runs and from what Titus has dismissed or fixed by hand. Read the whole posting (requirements and dates, not just the title) and go down this list for every candidate. When a case isn't covered, lean toward suggesting it with a note: Titus approves everything, but he can't see what you skipped.
+
+**Reject: it's stale.** Most rejections are this.
+- The term or season has passed or already started: "Summer 2026", "Fall 2026", a "2026–27 season" sports role once that season is under way.
+- Dates with no year (for example "Jun 3–Aug 7") that match last year's calendar, and nothing else on the page says 2027. If a sibling posting from the same employer says 2027, suggest it with a note instead.
+- The page says closed, filled, "no longer accepting applications", or shows a posting date or copyright more than a year old (2019, 2023, and so on).
+- The deadline has passed. Check against today's date, not the month.
+
+**Reject: the experience doesn't match the title.** Go by the requirements, not the title.
+- "Junior", "Entry Level", "Associate" or "Designer I" but asks for 3+ years (3–5, 4–7, 5+): reject.
+- A range starting at 2 (2–4 years): suggest with a note. 1–3 years: suggest with a note. 0–2 years, or "new grads welcome": clean.
+- Senior, Lead, Manager, Principal, Staff, Director or Mid-level in the title: reject even if the years look low.
+
+**Reject: it isn't really design.** Picture the listed duties. If fewer than about half of them produce visual or design work (layouts, graphics, interfaces, illustrations, animation, product forms), reject it.
+- Common look-alikes: marketing coordinator or specialist, social media manager (mostly posting, scheduling, copy), content strategist or copywriter, product manager, front-end or web developer, "product design engineer" or mechanical CAD, food or menu program, operations, sales or business development, photographer or videographer only.
+- A marketing or communications internship can pass if the design work is clearly the core (for example "design social graphics, flyers and signage" leading the duties list).
+
+**Reject: students can't take it.**
+- Credit is the only pay, or it says unpaid or volunteer. (If pay just isn't mentioned, suggest with a note instead.)
+- Graduate, MFA or PhD students only, or "recent BFA grads" only, for an internship.
+- Only for students of one specific other school (for example "Iowa students only"). If it merely prefers local students, suggest with a note.
+- Outside the US, or "remote" but only for people in another country.
+
+**Suggest with a note** (`scout_notes`, level `"note"`, one plain sentence each):
+- No pay stated anywhere.
+- 1–3 or 2–4 years of experience.
+- "Summer" with no year, but other evidence points to 2027.
+- "Remote, anywhere": ask Titus to confirm US students can take it.
+- The employer is a staffing agency, or a company you can't find a real website for (watch for generic "Graphic Designer | Entry Level" postings from vague "Technologies" or "Services" companies): "Couldn't confirm this employer; check it's a real company before approving."
+- The only link you found is an aggregator (LinkedIn, Indeed, ZipRecruiter, Handshake). Search once for the employer's own posting and use that if it exists; if not, keep the aggregator link and say so.
+- Sports teams, venues and events: say which season or dates the posting covers, since these roles repeat every year.
+- Unusual demands students should know about up front: nights, weekends and game days; a required on-site relocation; a faith statement; a portfolio due with the application.
+
+**Duplicates.** Before suggesting, check the board's listings, including archived and dismissed ones, for the same company with a similar title, and the same posting under a parent company or a different board's URL. A dismissed item is a "no" from Titus: don't suggest the same posting again.
+
+### Writing it up well
+
+- `summary`: exactly two sentences. First, what you'd actually do, naming two or three concrete tasks or tools from the posting. Second, who it suits (major, skills, year) plus one practical detail (location, hours, term). No hype words: skip "exciting", "amazing", "great opportunity", "fast-paced" unless quoting.
+  - Good: "Create 2-D and 3-D motion graphics for FC Cincinnati's in-stadium and LED screens, including scoreboard and highlight packages, and help the match production team on game days. Suits motion, graphic design or animation students with a strong portfolio who can work nights, weekends and holidays."
+  - Too vague: "This is an exciting opportunity to join a dynamic creative team and grow your design skills."
+- `role_title` exactly as posted; `company` is the brand the student works for, not the parent or the careers-site host.
+- `categories`: tag every area that is real work in the role, not just mentioned once. Illustration needs drawing or illustration among the main duties or as a stated skill; Animation needs animation or motion as a main duty; Industrial Design needs physical product form, materials or structure work.
+- `pay`: copy the posted figure in the short format; never estimate one.
+- `class_years`: if it says "rising juniors and seniors", that's Sophomore and Junior this year (they'll be juniors/seniors next summer). When unsure, include the years and add a note.
+
 ## 4. Write up each suggestion
 
 For each posting that passes, build a listing with these fields, the same shape the board's own "Fill in details" uses:
