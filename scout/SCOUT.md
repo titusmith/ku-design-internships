@@ -34,7 +34,7 @@ Set `archived_at` and `updated_at` to now. Archiving only hides a listing from s
 
 ### Job boards checked every week
 
-Titus asked for these boards to be checked on every run, on top of the rotating watch list. Each entry in `job_boards` gives a `url`, `notes` and `search` queries. Run every one of its `search` queries every week. Use extended mode for The Brand Identity's query (standard mode misses it); use standard mode for the others (TeamWork Online), and retry a query in extended mode only if its standard results are empty or clearly stale. Skip any board marked `"own_task": true`: a separate task checks it. For boards whose listing page blocks automated reads (TeamWork Online), the search results are the way in: open the job pages they return.
+Titus asked for these boards to be checked on every run, on top of the rotating watch list. Each entry in `job_boards` gives a `url`, `notes` and `search` queries. Run every one of its `search` queries every week. Use extended mode for The Brand Identity's and GameCompanies' queries (standard mode misses them); use standard mode for the others (TeamWork Online), and retry a query in extended mode only if its standard results are empty or clearly stale. Skip any board marked `"own_task": true`: a separate task checks it. For boards whose listing page blocks automated reads (TeamWork Online), the search results are the way in: open the job pages they return.
 
 1. Reach the board through search first. Unattended runs can't open a page that no search has returned, because nobody is there to approve it. Run WebSearch for the board's `search` queries (for example `site:the-brandidentity.com jobs`, and `site:the-brandidentity.com/jobs/roles intern OR junior`). Then WebFetch the listing page, or any role pages, from those results, and get every role on it. If the listing page still can't be opened, screen the role pages that searches return, and say so in the log.
 2. Skip roles that obviously fail before opening them: Mid-weight, Senior, Lead, Director or Creative Director level; non-design roles (strategy, business development, production management); and roles located only outside the United States.
@@ -56,7 +56,7 @@ Skip a candidate without fetching it if its URL (or company + very similar title
 Otherwise, open the posting and decide. The candidate must meet all of these.
 
 **For internships (`job_type: "Internship"`):**
-- It's a design role: graphic, brand, visual, packaging, motion, illustration, animation (2D/3D, storyboarding, VFX), industrial or physical product design (consumer products, furniture, footwear, toys, exhibits, CMF), UX, UI, product, interaction or web/app design, or design research. It's not marketing, product management, engineering (including mechanical engineering roles titled "product design engineer") or sales.
+- It's a design role: graphic, brand, visual, packaging, motion, illustration, animation (2D/3D, storyboarding, VFX), industrial or physical product design (consumer products, furniture, footwear, toys, exhibits, CMF), UX, UI, product, interaction or web/app design, design research, or game art (2D/3D, concept, character, environment, UI art, cinematics, VFX). It's not marketing, product management, engineering (including mechanical engineering roles titled "product design engineer"), sales, or game design in the sense of systems, level or narrative design.
 - It's paid. If no pay is stated, it can still go in, with a note asking Titus to confirm it's paid.
 - It's in the United States, or it's remote and open to people in the US. "Remote – anywhere" counts, but add a note asking Titus to confirm US students can take it. Also add a note if the pay isn't in US dollars.
 - It's open to undergraduates, and realistically to sophomores or juniors (seniors are fine too).
@@ -76,7 +76,7 @@ Anything that clearly fails a rule is rejected. Don't suggest it. Record it in `
 
 ### Judgment calls: reject, note, or let through
 
-These come from past runs and from what Titus has dismissed or fixed by hand. Read the whole posting (requirements and dates, not just the title) and go down this list for every candidate. When a case isn't covered, lean toward suggesting it with a note: Titus approves everything, but he can't see what you skipped.
+These come from past runs and from what Titus has dismissed or fixed by hand. Read the whole posting (requirements and dates, not just the title) and go down this list for every candidate. **When unsure, flag it; don't guess.** If you can't tell whether a rule applies (the year isn't clear, the duties are vague, you can't confirm the pay or the employer), suggest it with a note saying exactly what you couldn't confirm. Reject only when a rule clearly fails. Titus approves everything, but he can't see what you skipped.
 
 **Reject: it's stale.** Most rejections are this.
 - The term or season has passed or already started: "Summer 2026", "Fall 2026", a "2026–27 season" sports role once that season is under way.
@@ -175,11 +175,15 @@ Append to `scout/log.md`: the date, the week's group, the number of searches run
 
 Then send Titus the review list. This message is emailed to him, and he approves from it, so make it complete:
 - First line: "**N waiting for review** on KU Design Job Leads (X new this run)." Count everything with status `"suggested"`, not just this run's finds.
-- Then the numbered list, exactly as `python3 tools/review.py list jobs <the board file you published>` prints it. Mark this run's new ones with "(new)".
+- Then the numbered list, exactly as `python3 tools/review.py list jobs <the board file you published>` prints it. Mark this run's new ones with "(new)", and under each new one add one short "Why:" line naming the rule calls you made, for example "Why: Summer 2027, $22/hr, 0–2 yrs; note: remote, confirm US" or "Why: passes all rules". This lets Titus see where a rule slipped.
+- If you archived anything in step 1b: "Archived (expired):" and one line each.
+- Then a short "Rejected this run" line with counts by reason (for example "stale 6, not design 3, 3+ yrs 2, dead link 1").
 - Then: "Reply here with **approve all**, **approve 1, 3**, or **dismiss 2**, and it goes live on jobs.kansas.design right away."
 - Anything that went wrong, if relevant.
 
 If nothing is waiting, say so in one line.
+
+**Monthly check-in (first Friday of each month).** Add a section "Rules check-in" at the end. Look at the last 4–5 weeks: listings Titus dismissed (status `"dismissed"` with `updated_at` in that window), listings he edited after approving (compare against what you suggested, where `scout_notes` or the log shows it), and this month's rejections in `seen.json`. Group them by apparent reason (wrong year, not really design, too senior, duplicate, wrong tag, and so on), give counts and one example each, and propose at most three specific wording changes to step 3's rules that would have caught them. Don't change the rules yourself: Titus decides. Keep it under 12 lines.
 
 ## 8. When Titus replies with decisions
 

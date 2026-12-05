@@ -22,6 +22,17 @@
         "site:teamworkonline.com \"creative services\" intern 2027",
         "site:teamworkonline.com designer Kansas City OR St. Louis OR Omaha OR Denver OR Dallas"
       ]
+    },
+    {
+      "name": "GameCompanies (GC Jobs)",
+      "url": "https://gamecompanies.com/jobs",
+      "notes": "Added by Titus on Dec 4, 2026. Games-industry jobs board covering indie and AAA studios worldwide (art, animation, UI, game design, programming, marketing). The listing page loads by script and shows nothing to WebFetch, but individual job pages (gamecompanies.com/jobs/<title>-<id>) are indexed and open: reach them with extended-mode WebSearch using the queries below. Each page shows company, location with a country flag, employment type, experience (\"0–1 years\"), pay and tags. Skip any page whose title ends in \"- removed\", anything outside the US (or remote outside the US), and past terms (Summer 2026). In scope: 2D/3D game art, concept art, character art, UI art and UI/UX, animation, cinematics, VFX and marketing art. Out of scope: game design (systems, level, narrative), writing, programming, production, business and marketing strategy roles. Use the studio's own posting (the Apply link or their careers site) as link_url when you can find it; otherwise the GC page with a note.",
+      "search": [
+        "\"gamecompanies.com/jobs/\" intern artist OR animation OR \"UI\" USA",
+        "\"gamecompanies.com/jobs/\" \"2027\" intern",
+        "\"gamecompanies.com/jobs/\" junior OR associate artist OR animator OR \"UI designer\" USA"
+      ],
+      "own_task": false
     }
   ],
   "broad_searches": [

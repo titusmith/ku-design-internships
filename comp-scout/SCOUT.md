@@ -64,6 +64,7 @@ A new **competition** must meet all of these:
 - Entry fee is shown. Fees over $100 per entry are fine, but add a heads-up to the `summary` (see step 4) and a note for Titus.
 - It isn't spec work. Reject "competitions" that are really a company or organization getting free design work for its own use: a logo, mascot, packaging, ad campaign, poster or app design for that sponsor, where the winning entry (or every entry) is used commercially, and the prize is small next to what the work is worth or is just "exposure". Record it in `seen.json` as "spec work". Student competitions with a fictional or educational brief, or ones run by design organizations (AIGA, Adobe Design Awards, D&AD, Communication Arts and so on), aren't spec work.
 - Rights check: read the terms for who owns the entries. If entrants give up ownership, or grant the organizer broad, unpaid rights to use or adapt entries beyond promoting the competition, it can still go in (if it isn't spec work), but say so in the summary ("Heads up: entrants give the organizer rights to use all entries.") and add a note for Titus.
+- When unsure whether a rule applies (unclear eligibility, edition year, or rights terms), suggest it with a note saying exactly what you couldn't confirm, rather than guessing. Reject only when a rule clearly fails.
 - Don't skip a competition because its deadline is close. Students often enter work from recent classes or projects, so a deadline a week or two out is still worth listing as long as it hasn't passed.
 
 **Startup- and company-backed challenges** (like Stellic's Pathfinders, Figma's FigBuild or Apple's Swift Student Challenge) are a priority: Titus considers them a big deal for students. Check every page and search in `company_challenges` each run. They count as competitions and follow the same rules, plus:
@@ -126,7 +127,7 @@ If there are no changes, skip to step 6.
 
 Send Titus the review list. This message is emailed to him, and he approves from it, so make it complete:
 - First line: "**N waiting for review** on KU Design Competitions (X new entries and Y date or fee updates this run)." Count everything waiting, not just this run's changes.
-- Then the numbered list, exactly as `python3 tools/review.py list comps <the board file you published>` prints it (run it from the ku-design-internships clone). Mark this run's items with "(new)".
+- Then the numbered list, exactly as `python3 tools/review.py list comps <the board file you published>` prints it (run it from the ku-design-internships clone). Mark this run's items with "(new)", and under each new one add one short "Why:" line naming the rule calls you made (for example "Why: 2026 edition, $45 fee, rights OK" or "Why: passes; note: rights clause").
 - Then: "Reply here with **approve all**, **approve 1, 3**, or **dismiss 2**, and it goes live right away."
 - Anything that went wrong, if relevant.
 
