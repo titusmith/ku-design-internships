@@ -6,51 +6,17 @@
 <title>KU Design Job Leads</title>
 <meta name="description" content="A curated internship and job board for KU design students.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230049B8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16'/%3E%3Crect width='20' height='14' x='2' y='6' rx='2'/%3E%3C/svg%3E">
+<link rel="preload" href="https://kansas.design/ds/DMSans-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="https://kansas.design/ds/kansas-design.css">
 <style id="styles">
-:root{
-  --bg:#FAFAFA;--fg:#262626;--card:#FFFFFF;--muted:#F0F2F5;--muted-fg:#666666;
-  --border:#E0E0E0;--primary:#0049B8;--primary-fg:#FFFFFF;--secondary:#0049B8;--secondary-fg:#FFFFFF;
-  --accent:#E6EFFF;--accent-fg:#0049B8;--destructive:#EF4444;--ring:#0049B8;--ku-gray:#333333;
-  --overlay:rgba(38,38,38,.6);
-  --b-gd-bg:#FFEDD5;--b-gd-fg:#9A3412;--b-gd-bd:#FED7AA;
-  --b-ux-bg:#DBEAFE;--b-ux-fg:#1E40AF;--b-ux-bd:#BFDBFE;
-  --b-green-bg:#D1FAE5;--b-green-fg:#065F46;--b-green-bd:#A7F3D0;
-  --b-amber-bg:#FEF3C7;--b-amber-fg:#92400E;--b-amber-bd:#FDE68A;
-  --b-rose-bg:#FFE4E6;--b-rose-fg:#9F1239;--b-rose-bd:#FECDD3;
-  --b-violet-bg:#EDE9FE;--b-violet-fg:#5B21B6;--b-violet-bd:#DDD6FE;
-  --radius:.5rem;
-  --font:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
-  box-sizing:border-box;
+:root{box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
   padding-bottom:env(safe-area-inset-bottom,0px);
-  color-scheme:light;
-}
+  color-scheme:light;}
 @media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#121212;--fg:#F2F2F2;--card:#1A1A1A;--muted:#262626;--muted-fg:#A6A6A6;
-    --border:#333333;--primary:#005CE6;--secondary:#005CE6;--accent:#1A3366;--accent-fg:#99C2FF;
-    --destructive:#F87171;--ring:#3D86F5;--ku-gray:#1F1F1F;--overlay:rgba(0,0,0,.7);
-    --b-gd-bg:#3B2410;--b-gd-fg:#FDBA74;--b-gd-bd:#5C3515;
-    --b-ux-bg:#172A4D;--b-ux-fg:#93C5FD;--b-ux-bd:#1E3A6E;
-    --b-green-bg:#0F2F24;--b-green-fg:#6EE7B7;--b-green-bd:#14463A;
-    --b-amber-bg:#35270B;--b-amber-fg:#FCD34D;--b-amber-bd:#4D3910;
-    --b-rose-bg:#3A1520;--b-rose-fg:#FDA4AF;--b-rose-bd:#5A1E2D;
-  --b-violet-bg:#2A1F4A;--b-violet-fg:#C4B5FD;--b-violet-bd:#3B2C66;
-    color-scheme:dark;
-  }
+  :root:not([data-theme="light"]){color-scheme:dark;}
 }
-:root[data-theme="dark"]{
-  --bg:#121212;--fg:#F2F2F2;--card:#1A1A1A;--muted:#262626;--muted-fg:#A6A6A6;
-  --border:#333333;--primary:#005CE6;--secondary:#005CE6;--accent:#1A3366;--accent-fg:#99C2FF;
-  --destructive:#F87171;--ring:#3D86F5;--ku-gray:#1F1F1F;--overlay:rgba(0,0,0,.7);
-  --b-gd-bg:#3B2410;--b-gd-fg:#FDBA74;--b-gd-bd:#5C3515;
-  --b-ux-bg:#172A4D;--b-ux-fg:#93C5FD;--b-ux-bd:#1E3A6E;
-  --b-green-bg:#0F2F24;--b-green-fg:#6EE7B7;--b-green-bd:#14463A;
-  --b-amber-bg:#35270B;--b-amber-fg:#FCD34D;--b-amber-bd:#4D3910;
-  --b-rose-bg:#3A1520;--b-rose-fg:#FDA4AF;--b-rose-bd:#5A1E2D;
-  --b-violet-bg:#2A1F4A;--b-violet-fg:#C4B5FD;--b-violet-bd:#3B2C66;
-  color-scheme:dark;
-}
+:root[data-theme="dark"]{color-scheme:dark;}
 html{scroll-padding-top:env(safe-area-inset-top,0px);height:100%}
 *,*::before,*::after{box-sizing:border-box;border-color:var(--border)}
 body{margin:0;min-width:320px;min-height:100%;background:var(--bg);color:var(--fg);font-family:var(--font);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
@@ -209,18 +175,18 @@ h1{font-size:1.875rem;line-height:2.25rem;font-weight:700;letter-spacing:-.025em
 .fab{position:fixed;right:1.5rem;bottom:calc(1.5rem + env(safe-area-inset-bottom,0px));z-index:40;display:flex;align-items:center;justify-content:center;width:3.5rem;height:3.5rem;border-radius:9999px;background:var(--secondary);color:var(--secondary-fg);box-shadow:0 10px 15px -3px rgba(0,0,0,.2),0 4px 6px -4px rgba(0,0,0,.15);border:0;cursor:pointer;transition:transform .15s;text-decoration:none}
 .fab:hover{transform:scale(1.05)}.fab:active{transform:scale(.95)}
 
-footer{border-top:1px solid var(--border);background:var(--ku-gray);color:#A6A6A6}
+footer{border-top:1px solid var(--border);background:var(--ku-gray);color:var(--foot-fg)}
 .foot-inner{max-width:80rem;margin:0 auto;padding:2.5rem 1rem}
 .foot-grid{display:grid;grid-template-columns:1fr;gap:2rem}
 @media (min-width:640px){.foot-grid{grid-template-columns:repeat(2,1fr)}}
 @media (min-width:1024px){.foot-grid{grid-template-columns:2fr 1fr 1fr}}
-.foot-brand{display:flex;align-items:center;gap:.5rem;color:#fff;font-weight:700;margin-bottom:.75rem}
-.foot-grid p{font-size:.875rem;margin:0;color:#BDBDBD;max-width:28rem}
-.foot-grid h4{margin:0 0 .75rem;font-size:.875rem;font-weight:600;color:#fff;text-transform:uppercase;letter-spacing:.05em}
+.foot-brand{display:flex;align-items:center;gap:.5rem;color:var(--foot-hi);font-weight:700;margin-bottom:.75rem}
+.foot-grid p{font-size:.875rem;margin:0;color:var(--foot-fg);max-width:28rem}
+.foot-grid h4{margin:0 0 .75rem;font-size:.875rem;font-weight:600;color:var(--foot-hi);text-transform:uppercase;letter-spacing:.05em}
 .foot-grid ul{list-style:none;margin:0;padding:0;font-size:.875rem}
 .foot-grid li+li{margin-top:.5rem}
-.foot-grid a{text-decoration:none;color:#BDBDBD;transition:color .15s}
-.foot-grid a:hover{color:#fff}
+.foot-grid a{text-decoration:none;color:var(--foot-fg);transition:color .15s}
+.foot-grid a:hover{color:var(--foot-hi)}
 .foot-copy{margin-top:2rem;border-top:1px solid rgba(166,166,166,.2);padding-top:1.5rem;text-align:center;font-size:.75rem;color:#8A8A8A}
 
 .overlay{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;background:var(--overlay);padding:1rem}
