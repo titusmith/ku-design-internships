@@ -107,7 +107,7 @@ async function save(env, path, bytes, msg) {
     },
     body: JSON.stringify({ message: msg || "New submission", content: b64(bytes) }),
   });
-  if (!res.ok) console.log("GitHub save failed", res.status, (await res.text()).slice(0, 300));
+  if (!res.ok) console.log("GitHub save failed", res.status, res.statusText, "server=" + res.headers.get("server"), "gh-req=" + res.headers.get("x-github-request-id"), "ct=" + res.headers.get("content-type"), (await res.text()).slice(0, 300));
   return res.ok;
 }
 
