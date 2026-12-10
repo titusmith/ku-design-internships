@@ -97,6 +97,18 @@ h1{font-size:1.875rem;line-height:2.25rem;font-weight:700;letter-spacing:-.025em
 .meta b{font-weight:500}
 .meta span{overflow:hidden;text-overflow:ellipsis}
 .shared{display:flex;align-items:center;gap:.25rem;font-size:.75rem;color:var(--secondary)}
+.d-connect{margin:.625rem 0 0;font-size:.9375rem;line-height:1.55}
+.d-connect a{color:var(--primary);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.kd-check{display:flex;gap:.5rem;align-items:flex-start;font-size:.875rem;font-weight:600;cursor:pointer}
+.kd-check input{margin:.2rem .15rem 0 0;flex:none;width:1rem;height:1rem;accent-color:var(--primary,#0049B8)}
+.kd-help{font-size:.8125rem;color:var(--muted-fg,#666);margin:.25rem 0 0 1.5rem}
+.contact svg{color:var(--primary);flex:none}
+.contact-link{color:var(--primary);font-weight:600;text-decoration:underline;text-underline-offset:2px}
+.contact-role{color:var(--muted-fg)}
+.contact-box{display:flex;gap:.625rem;align-items:flex-start;padding:.75rem .875rem;border:1px solid var(--border);border-radius:var(--radius);background:var(--accent)}
+.contact-box svg{color:var(--primary);flex:none;margin-top:.125rem}
+.contact-box p{margin:.125rem 0 0}
+.contact-tip{font-size:.8125rem;color:var(--muted-fg)}
 .chips{display:flex;flex-wrap:wrap;gap:.375rem}
 .blurb{margin:.25rem 0 0;font-size:.875rem;color:var(--muted-fg);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 .card-foot{margin-top:1rem}
@@ -360,6 +372,11 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
       apply_email: safeEmail(o.apply_email),
       deadline: dl || "Rolling",
       alumni_name: o.alumni_name ? String(o.alumni_name).trim() : "",
+      intro_ok: !!o.intro_ok,
+      intro_connection: o.intro_connection ? String(o.intro_connection).trim() : "",
+      contact_name: o.contact_name ? String(o.contact_name).trim() : "",
+      contact_role: o.contact_role ? String(o.contact_role).trim() : "",
+      contact_url: safeUrl(o.contact_url) || (safeEmail(String(o.contact_url || "").replace(/^mailto:/i, "")) ? "mailto:" + safeEmail(String(o.contact_url).replace(/^mailto:/i, "")) : ""),
       archived_at: o.archived_at ? String(o.archived_at) : "",
       status: o.status === "suggested" || o.status === "dismissed" ? o.status : "",
       scout_notes: (Array.isArray(o.scout_notes) ? o.scout_notes : []).filter(function (x) { return x && x.text; }).map(function (x) { return { level: x.level === "flag" ? "flag" : "note", text: String(x.text) }; }),
@@ -603,6 +620,22 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
     }
     return h + "</div>";
   }
+  var INTRO_EMAIL = "jobs@kansas.design";
+  function connectHTML(l) {
+    var out = [];
+    if (l.contact_name) {
+      var href = l.contact_url || "";
+      var nm = href ? '<a href="' + esc(href) + '"' + (href.indexOf("mailto:") === 0 ? "" : ' target="_blank" rel="noopener noreferrer"') + '>' + esc(l.contact_name) + "</a>" : "<b>" + esc(l.contact_name) + "</b>";
+      out.push("Questions? Reach out to " + nm + (l.contact_role ? " (" + esc(l.contact_role) + ")" : "") + ".");
+    }
+    if (l.alumni_name && l.intro_ok) {
+      var subj = encodeURIComponent("Intro request: " + l.role_title + " at " + l.company);
+      out.push("<b>" + esc(l.alumni_name) + "</b>" + (l.intro_connection ? " (" + esc(l.intro_connection) + ")" : "") + ' shared this and is open to helping interested students connect with their contact. <a href="mailto:' + INTRO_EMAIL + "?subject=" + subj + '">Email ' + INTRO_EMAIL + "</a> to be introduced.");
+    } else if (l.alumni_name) {
+      out.push("Shared by <b>" + esc(l.alumni_name) + "</b>" + (l.intro_connection ? " (" + esc(l.intro_connection) + ")" : "") + ".");
+    }
+    return out.length ? '<p class="d-connect">' + out.join("<br>") + "</p>" : "";
+  }
   function cardHTML(l) {
     var intern = l.job_type === "Internship";
     var dl = parseDeadline(l.deadline), left = daysLeft(l), exp = isExpired(l);
@@ -622,7 +655,6 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
         (l.location ? '<div class="meta">' + icon("map-pin", "i-sm") + "<span>" + esc(l.location) + "</span></div>" : "") +
         (chips ? '<div class="chips">' + chips + "</div>" : "") +
         (intern && l.class_years.length ? '<div class="meta">' + icon("graduation-cap", "i-sm") + "<span>" + esc(yearsText(l.class_years)) + "</span></div>" : "") +
-        (l.alumni_name ? '<div class="shared">' + icon("user", "i-xs") + "Shared by: " + esc(l.alumni_name) + "</div>" : "") +
         '<p class="blurb">' + esc(l.summary) + "</p>" +
         (isQueued(l) && editing() ? scoutNotesHTML(l) : "") +
       "</div>" +
@@ -722,7 +754,7 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
       '<div class="dialog-body">' +
         '<div><span class="lbl">Role / Title</span><h3 class="d-title">' + esc(l.role_title) + "</h3></div>" +
         '<div class="d-val">' + icon("building-2", "i-md") + '<div><span class="lbl">Company</span><p style="font-weight:600">' + esc(l.company) + (l.parent_company ? ' <span style="font-weight:400;color:var(--muted-fg)">(' + esc(l.parent_company) + ")</span>" : "") + "</p></div></div>" +
-        (l.alumni_name ? '<div class="shared" style="font-size:.875rem">' + icon("user") + "Alumni connection: " + esc(l.alumni_name) + "</div>" : "") +
+
         '<div class="d-row">' +
           (l.location ? '<div><span class="lbl">Location</span><p class="d-val">' + icon("map-pin") + esc(l.location) + "</p></div>" : "") +
           (l.work_mode ? '<div><span class="lbl">Work mode</span><p class="d-val">' + icon(l.work_mode === "Remote" ? "laptop" : "building-2") + esc(l.work_mode) + "</p></div>" : "") +
@@ -732,7 +764,7 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
         '<div class="chips">' + (isQueued(l) ? '<span class="badge b-sugg">' + icon("sparkles", "i-xs") + "Suggested</span>" : "") + catBadges(l) + typeBadge(l.job_type) + archiveBadge(l) + "</div>" +
         (isQueued(l) && editing() ? '<div><span class="lbl">Scout notes</span>' + (scoutNotesHTML(l) || '<p class="sugg-src">Passed the fit check with no notes.</p>') + "</div>" : "") +
         (intern && l.class_years.length ? '<div><span class="lbl">Open to</span><p class="d-val">' + icon("graduation-cap") + esc(yearsText(l.class_years)) + "</p></div>" : "") +
-        (l.summary ? '<div><span class="lbl">Summary</span><p class="d-summary">' + esc(l.summary) + "</p></div>" : "") +
+        (l.summary || connectHTML(l) ? '<div><span class="lbl">Summary</span>' + (l.summary ? '<p class="d-summary">' + esc(l.summary) + "</p>" : "") + connectHTML(l) + "</div>" : "") +
         '<div class="d-row" style="font-size:.875rem"><div><span class="lbl">Deadline</span><p class="d-val">' + icon("calendar") + esc(fmtDate(l.deadline)) + '</p></div><div><span class="lbl">Posted</span><p>' + esc(fmtPosted(l.created_at)) + "</p></div></div>" +
       "</div>" +
       '<div class="dialog-foot">' +
@@ -814,6 +846,11 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
         '<div class="field"><label for="f-pay">Pay</label><input class="input" id="f-pay" data-f="pay" placeholder="$22/hr or $5,000 stipend" value="' + esc(d.pay) + '"></div>' +
         '<div class="field"><label for="f-deadline">Deadline</label><div class="inline"><input class="input" id="f-deadline" type="date" data-f="deadline"' + (rolling ? " disabled" : ' value="' + esc(d.deadline) + '"') + '><label class="check"><input type="checkbox" id="f-rolling"' + (rolling ? " checked" : "") + ">Rolling</label></div></div>" +
         '<div class="field"><label for="f-alum">Shared by</label><input class="input" id="f-alum" data-f="alumni_name" placeholder="Alum or contact name" value="' + esc(d.alumni_name) + '"></div>' +
+        '<div class="field"><label for="f-conn">Their connection</label><input class="input" id="f-conn" data-f="intro_connection" placeholder="KU VisCom \'18, works on this team" value="' + esc(d.intro_connection || "") + '"></div>' +
+        '<div class="field full"><label class="check"><input type="checkbox" id="f-intro" data-intro' + (d.intro_ok ? " checked" : "") + '>Open to helping interested students connect with their contact</label><p class="hint">Shows their name (never their email) and asks students to email ' + "jobs@kansas.design" + ' for an introduction.</p></div>' +
+        '<div class="field"><label for="f-cname">Contact name</label><input class="input" id="f-cname" data-f="contact_name" placeholder="Person or team named in the posting" value="' + esc(d.contact_name || "") + '"></div>' +
+        '<div class="field"><label for="f-crole">Contact role</label><input class="input" id="f-crole" data-f="contact_role" placeholder="e.g. University Recruiter" value="' + esc(d.contact_role || "") + '"></div>' +
+        '<div class="field full"><label for="f-curl">Contact link or email</label><input class="input" id="f-curl" data-f="contact_url" placeholder="Their post, public profile, or the email the posting gives" value="' + esc(String(d.contact_url || "").replace(/^mailto:/, "")) + '"></div>' +
         '<div class="field full"><label for="f-sum">Summary</label><textarea class="textarea" id="f-sum" data-f="summary" placeholder="Two sentences on what the role is and who it suits.">' + esc(d.summary) + "</textarea></div>" +
         '<div class="field"><label for="f-link">Posting link</label><input class="input" id="f-link" type="url" data-f="link_url" placeholder="https://" value="' + esc(d.link_url) + '"></div>' +
         '<div class="field"><label for="f-mail">Apply by email</label><input class="input" id="f-mail" type="email" data-f="apply_email" placeholder="jobs@company.com" value="' + esc(d.apply_email) + '"></div>' +
@@ -834,6 +871,7 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
     if (!el.querySelector(".form")) return;
     var d = m.draft;
     el.querySelectorAll("[data-f]").forEach(function (inp) { if (!inp.disabled) d[inp.getAttribute("data-f")] = inp.value; });
+    var intro = el.querySelector("[data-intro]"); if (intro) d.intro_ok = intro.checked;
     var years = el.querySelectorAll("[data-year]");
     if (years.length) d.class_years = Array.prototype.filter.call(years, function (c) { return c.checked; }).map(function (c) { return c.getAttribute("data-year"); });
     var cb = el.querySelectorAll("[data-cat]");
@@ -896,6 +934,9 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
       '- "apply_email": email to apply, or null\n' +
       '- "deadline": application deadline as "YYYY-MM-DD", or "Rolling" if none is stated\n' +
       '- "alumni_name": the person who shared the posting if mentioned, else null\n' +
+      '- "contact_name": a person or team the posting itself names for questions (for example a named recruiter or a careers inbox), else null. Never guess one.\n' +
+      '- "contact_role": that contact\'s title or team, else null\n' +
+      '- "contact_url": the email address or link the posting gives for that contact, else null\n' +
       '- "issues": an array screening this posting for KU undergraduate design students, each item {"level": "flag" or "note", "text": "..."}, following these rules:\n\n' + FIT_RULES + '\n\nUse [] if the posting fits.\n\n' +
       (safeUrl(state.modal && state.modal.aiLink) ? "The posting's URL is " + safeUrl(state.modal.aiLink) + ". The pasted text may include site menus and footers; ignore them.\n\n" : "The pasted text may include site menus and footers; ignore them.\n\n") +
       (hasImage ? "The posting is in the attached image." + (text ? "\n\nExtra text:\n" + text : "") : "Posting:\n\"\"\"\n" + text.slice(0, 20000) + "\n\"\"\"");
@@ -1299,6 +1340,8 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
             '<div class="kd-f kd-full"><label for="kd-details">Details <span class="kd-opt">(pay, who it\'s for, anything else)</span></label><textarea class="kd-in" id="kd-details" name="details"></textarea></div>' +
             '<div class="kd-f"><label for="kd-name">Your name <span class="kd-opt">(optional)</span></label><input class="kd-in" id="kd-name" name="name" autocomplete="name"></div>' +
             '<div class="kd-f"><label for="kd-email">Your email <span class="kd-opt">(optional)</span></label><input class="kd-in" id="kd-email" name="email" type="email" autocomplete="email"></div>' +
+            '<div class="kd-f kd-full"><label class="kd-check"><input type="checkbox" id="kd-intro" name="intro_ok" value="yes">Open to helping interested students connect with my contact</label><p class="kd-help">We\'ll show your name on the posting, never your email. Students write to jobs@kansas.design and we pass their note along to you.</p></div>' +
+            '<div class="kd-f kd-full" id="kd-conn-wrap" hidden><label for="kd-conn">Your connection <span class="kd-opt">(optional)</span></label><input class="kd-in" id="kd-conn" name="connection" placeholder="KU VisCom \'18, I work on this team"></div>' +
             '<div class="kd-hp" aria-hidden="true"><label>Website<input name="website" tabindex="-1" autocomplete="off"></label></div>' +
           "</div><div class=\"kd-err\" hidden></div>" +
         "</form>" +
@@ -1310,6 +1353,7 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
       if (e.target.closest && e.target.closest('[data-kd="send"]')) send();
     });
     ov.querySelector("form").addEventListener("submit", function (e) { e.preventDefault(); send(); });
+    ov.querySelector("#kd-intro").addEventListener("change", function (e) { ov.querySelector("#kd-conn-wrap").hidden = !e.target.checked; });
     document.addEventListener("keydown", onKey);
     setTimeout(function () { var f = ov && ov.querySelector("#kd-link"); if (f) f.focus(); }, 0);
   }
@@ -1339,6 +1383,7 @@ textarea.kd-in{min-height:5.5rem;resize:vertical}
     fd.forEach(function (v, k) { body[k] = String(v).trim(); });
     err.hidden = true;
     if (!body.link && !body.details) { err.textContent = "Add a link or a few details about the posting."; err.hidden = false; return; }
+    if (body.intro_ok && !body.name) { err.textContent = "Add your name so students know who can connect them."; err.hidden = false; return; }
     if (body.link && !/^https?:\/\//i.test(body.link)) body.link = "https://" + body.link;
     btn.disabled = true; btn.textContent = "Sending…";
     if (window.claude) { done(true); return; }

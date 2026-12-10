@@ -147,6 +147,10 @@ For each posting that passes, build a listing with these fields, the same shape 
 | `apply_email` | only if the posting says to apply by email, else `""` |
 | `deadline` | `"YYYY-MM-DD"` if one is stated, else `"Rolling"` |
 | `alumni_name` | `""` |
+| `intro_ok`, `intro_connection` | `false`, `""` (only set from submissions where someone opted in) |
+| `contact_name` | a person or team the posting itself names for questions, e.g. a named recruiter or "Talent Acquisition team"; else `""`. Take it only from the posting or the employer's own page. Never search for employees to fill it in. |
+| `contact_role` | that contact's title or company/team in a few words, else `""` |
+| `contact_url` | the email (as `mailto:...`) or link the posting gives for that contact, else `""` |
 | `archived_at` | `""` |
 | `status` | `"suggested"` |
 | `scout_notes` | `[{"level": "note", "text": "..."}]` for anything Titus should double-check (no pay stated, 1–3 years of experience, unclear class years, odd location); `[]` if it's clean |

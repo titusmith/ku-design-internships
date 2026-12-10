@@ -66,7 +66,7 @@ export default {
       if (body.website) return json({ ok: true }, 200, cors);
 
       const f = {};
-      for (const k of ["kind", "title", "org", "link", "deadline", "details", "name", "email", "board"]) {
+      for (const k of ["kind", "title", "org", "link", "deadline", "details", "name", "email", "board", "intro_ok", "connection"]) {
         f[k] = typeof body[k] === "string" ? body[k].trim().slice(0, MAX_FIELD) : "";
       }
       if (!f.link && !f.details) return json({ ok: false, error: "Add a link or some details about the posting." }, 400, cors);
