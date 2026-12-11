@@ -98,3 +98,12 @@ One entry per Friday run, newest at the bottom.
 - Skipped, not recorded (retry later): Terraboost Media Graphic Designer, Naperville ($21–22/hr, 1+ yr; still only on Built In, no employer page); an "Associate Product Designer (College Grad 2027)" role in Redwood City on IxDF, with the employer name hidden and no employer page.
 - Board not republished (no changes).
 - Public index.html: `tools/sync_site.py` still truncates the page (test output was 75 KB smaller and missing a script block; its wrapper-stripping cuts at the first `</html>` after the app script). Instead, only the board-data block in the existing index.html was replaced with the published listings, using the script's own filter. The page rendered in a browser with no errors. That adds 3 newly published posts (Legends Global GD Intern, Sporting KC Creative Designer, FC Cincinnati Motion Graphics Intern). sync_site.py needs a fix before it's used again.
+
+## 2026-12-11 (Fri, combined scheduled run; ISO week 50 → group C, even-week searches)
+- Board loaded (Version before 293): 253 listings, nothing waiting. Archived 9 expired: Duolingo and Dog is Human (deadline passed); MJH, Dimensional Innovations, Applied Food Sciences, Designworks, Bass Pro, In-N-Out, PredictIt (rolling, older than 60 days).
+- Searches: about 48 WebSearch (1 The Brand Identity, 5 TeamWork, 3 GameCompanies, 12 broad, 21 company/follow-up). Pages screened through web-fetch: about 55.
+- The Brand Identity: listing read (20 roles, Intern 0); no new eligible role (Swap already suggested before). TeamWork: Indianapolis 500 Festival GD internship is the only new pass.
+- GameCompanies (first run): extended searches found few open job pages and the pages that were tried returned client errors; leads came from studio sites (Riot, Disney) instead.
+- Suggested: 11. Rejected: recorded in seen.json (closed/filled, past term, unpaid, stale, dead link, not design).
+- Skipped, not recorded (retry): Disney FX Design & VFX Spring 2027 (client error), Shure Industrial Design Intern (page text empty), Olsson 5408543008 (rate limited), Atlassian 26266 (timed out), Disney WDI Special Effects and Graphic Fabrication spring interns (not opened).
+- Public index.html synced with tools/sync_site.py (251 published); board version 1796993959-66d5.
