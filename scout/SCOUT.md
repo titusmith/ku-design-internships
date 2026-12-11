@@ -20,7 +20,7 @@ Every listing counts for duplicate checks, whatever its `status` (`""` = publish
 
 Before scouting, archive published listings (status `""`, `archived_at` empty) that have run out:
 - Any listing whose `deadline` date has passed.
-- Full-Time, Part-Time and Freelance listings with a `"Rolling"` deadline whose `created_at` is more than 60 days ago.
+- Full-Time, Part-Time and Freelance listings with a `"Rolling"` deadline whose `created_at` is more than 60 days ago, but only after opening the link and finding the posting closed, gone or redirected to a general careers page. If it is still open, leave it and don't check it again for 30 days (add a scout note "Still open on <date>").
 Set `archived_at` and `updated_at` to now. Archiving only hides a listing from students; Titus can restore it from the Archived view. Leave internships with rolling deadlines alone (they run on a term, not a hiring window). Save these changes together with this run's suggestions in step 5 (publish once even if there are no suggestions), and list what you archived in the report as one line per listing, so Titus can restore anything still open.
 
 ## 2. Decide what to check this week
