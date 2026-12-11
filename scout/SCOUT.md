@@ -8,7 +8,7 @@ You are the weekly scout for **KU Design Job Leads**, a curated board of paid de
 - Memory of past decisions: `scout/seen.json` (create it if missing)
 - Run log: `scout/log.md` (append one entry per run)
 
-Work through the steps in order. If a step fails, note it in the log and keep going where you safely can. Never delete or edit listings that are already on the board, other than adding new suggested ones.
+Work through the steps in order. If a step fails, note it in the log and keep going where you safely can. Never delete listings that are already on the board, and never edit them except to archive expired ones (step 1b). Adding new suggested listings is fine.
 
 ## 1. Load the board
 
