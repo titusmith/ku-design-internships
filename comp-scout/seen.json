@@ -758,5 +758,30 @@
   "result": "rejected",
   "reason": "TEI 2027 (Jan 24–27) has no Student Design Challenge in its call",
   "date": "2026-12-04"
+ },
+ "https://iida.org/submissions/2027-iida-student-design-competition": {
+  "result": "rejected",
+  "reason": "interior design, outside board scope",
+  "date": "2026-12-11"
+ },
+ "https://idec.org/competition/2026-2027-student-design-competition/": {
+  "result": "rejected",
+  "reason": "interior design, outside board scope",
+  "date": "2026-12-11"
+ },
+ "https://www.steelcase.com/discover/information/architects-and-designers/next-student-design-competition/": {
+  "result": "rejected",
+  "reason": "interior design, outside board scope",
+  "date": "2026-12-11"
+ },
+ "https://www.archdaily.com/campus/awards/2027": {
+  "result": "rejected",
+  "reason": "architecture awards, outside board scope",
+  "date": "2026-12-11"
+ },
+ "https://www.vrac.iastate.edu/hci/usabilithon/": {
+  "result": "rejected",
+  "reason": "campus-only event",
+  "date": "2026-12-11"
  }
 }

@@ -123,3 +123,9 @@ One entry per run, newest at the bottom.
 - Dates: checked listings not covered on Dec 3 through 8 searches and 9 organizer pages. 0 proposals. Still last cycle only: GDUSA Digital (2025 edition page, deadline Feb 27, 2026), SPD-U (2026 call, closed Mar 20, 2026; no 2027 call yet), 3x3 Show No. 24 (no call; Show23 winners announced), SND student (SND47 page only), PRINT Awards (2026 posts only), Portfolio Night (2026 only), IDSA Student Merit Awards (nothing for 2027). American Illustration 46: AI-AP deadlines page says "First Deadline: March, 2027" with no day, so the board's estimated Mar 5 stays an estimate. Not proposed.
 - New entries: 8 searches (poster, illustration, product challenges, Figma design-a-thon, KC student events, CHI/TEI/YCN). 0 suggestions. Rejected 2: CHI 2027 (Pittsburgh, May 10–14) has no Student Design Competition this year (only a research competition); TEI 2027 has no Student Design Challenge.
 - Problems: WebFetch only through helper agents. add_repo not available (repo already cloned with push access). No Gmail connector.
+
+## 2026-12-11 (Fri, combined scheduled run; ISO week 50, every-other-week)
+- Board loaded: 135 listings (132 live), nothing waiting (earlier proposals cleared). Not republished: no changes.
+- Dates: 9 searches and 10 organizer pages. 0 proposals. SEGD 2027 entry portal opens Dec 15 (no deadline posted yet): check next run. Stanford Longevity closed Dec 1, next cycle not posted. GDUSA AGDA closed Nov 13. Society of Illustrators call page still shows 2024; Stellic still shows summer 2026.
+- New entries: 15 searches. 0 suggestions. Rejected 6 (interior or architecture, engineering, campus-only).
+- Problems: WebFetch permission prompts went unanswered (PROVENANCE_REQUIRED) for 10 pages: National Student Show rules, Infected By Art, LibArt, PRINT Awards, GLITCH, SND, TDK Awards, World Illustration Awards, Dieline rates, CreativeMornings KC. No Gmail connector.
