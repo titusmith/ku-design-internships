@@ -34,8 +34,12 @@ Run it for each search in `linkedin_job_searches` in `scout/watchlist.json`. Rea
 
 ## Turning a lead into a suggestion
 
-- **Find the employer's own posting** (their careers site, Workday, Greenhouse, Lever and so on), using the link in the post if there is one, else WebSearch for the company and role title. Use it as `link_url`. A LinkedIn short link (`lnkd.in/...`) shows LinkedIn's "external link" page first: read the real address from that page and go there instead.
-- If the only page is LinkedIn's own job listing, keep that link without its query string and add a note: "Only found on LinkedIn; couldn't find the employer's own posting."
+- **Find the employer's own posting** and use it as `link_url`. This is what Titus does by hand, and it matters: LinkedIn's Apply button doesn't expose the employer's address, so never rely on it (and never click Apply). Instead:
+  1. If the post links to the opening, follow that. A LinkedIn short link (`lnkd.in/...`) shows LinkedIn's "external link" page first: read the real address from that page and go there.
+  2. Otherwise, in Chrome, open the company's own careers site (find it from the company's website or a WebSearch for "<company> careers") and search it for the role title. Most use Workday, Greenhouse, Lever, iCIMS, SmartRecruiters or their own job search. Match on title, location and term, and open the posting to confirm it's the same role and still open.
+  3. Only if neither works, try a WebSearch for the exact title and company.
+  Read the posting on the employer's page for pay, dates and requirements; it's usually fuller than LinkedIn's copy.
+- If you truly can't find the employer's page after those steps, keep the LinkedIn listing link without its query string and add a note: "Only found on LinkedIn; couldn't find the employer's own posting."
 - If the opening is an application form or a PDF (some agencies do this), that's fine as the link; add a note saying so.
 - Apply every fit rule from SCOUT.md step 3 and write it up as step 4 says. Set `found_via` to "Found <date> on LinkedIn: <who shared it, or 'job search: <words>'>". Name a person who shared it only by name, as LinkedIn shows it; never copy anything else about them.
 - Skip anything already on the board (any status, including archived) or in `seen.json`. Record clear rejections in `seen.json` as SCOUT.md says.
