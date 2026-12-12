@@ -1,5 +1,7 @@
 # Friday LinkedIn pass: instructions
 
+> **Note (Dec 11, 2026):** the scheduled task no longer reads this file. Its full instructions, including the fit rules, now live in the task's own prompt, so it can run without GitHub. This file is kept as a reference. When the fit rules in SCOUT.md change, update the task's prompt too.
+
 This is a small add-on to the Friday scout (`scout/SCOUT.md`). It checks Titus's own LinkedIn for design jobs and internships that people share or that LinkedIn's job search turns up, and adds the ones that fit to the board's **Suggested** queue. It runs on Titus's computer, in his real Chrome (Claude in Chrome, the `mcp__claude-in-chrome__*` tools), where he is already signed in to LinkedIn.
 
 Everything in `scout/SCOUT.md` about the board, the fit rules (step 3), writing each suggestion (step 4), publishing (step 5) and `seen.json` applies here too. Read SCOUT.md steps 1 and 3–5 before you start. This file only adds where to look and how to behave on LinkedIn.
