@@ -108,3 +108,12 @@ One entry per Friday run, newest at the bottom.
 - Skipped, not recorded (retry): Disney FX Design & VFX Spring 2027 (client error), Shure Industrial Design Intern (page text empty), Olsson 5408543008 (rate limited), Atlassian 26266 (timed out), Disney WDI Special Effects and Graphic Fabrication spring interns (not opened).
 - Public index.html synced with tools/sync_site.py (251 published); board version 1796993959-66d5.
 - 2026-12-11 — LinkedIn pass (manual, first run): feed ~48 posts + 5 connection-post searches + 1 job search (design intern summer 2027). Leads ~25; 15 already on board; suggested 9 (Bernstein-Rein from feed; Pure Fishing, Activision UI/UX Tech Design, Des Moines Menace, Mercury Marine ID, Wilson Product Artwork, Formlabs ID, Whitney GD, DICK'S Product Design from job search). LinkedIn's Apply links aren't readable, so most links are LinkedIn job pages with a note.
+
+## 2026-12-18 (Fri, combined scheduled run; ISO week 51 → group D, odd-week searches)
+- Part B (competitions board) skipped: ISO week 51 is odd (Sept–Mar runs on even weeks).
+- Board loaded (version 1797517703-29cd): 302 listings, nothing waiting. Archived 2 expired: American Express Associate - Product Design (Dec 13), L.L.Bean Merchandising Graphic Design Intern (Dec 12). MJH Jr. Graphic Designer, Rogue Fitness Junior GD and Infinity Consumer Products GD (rolling, older than 60 days) couldn't be checked (fetch blocked); left published. Infinity's link is a general contact page.
+- Searches: about 34 WebSearch (2 Brand Identity, 5 TeamWork, 3 GameCompanies, 12 broad, 7 group-D/repeat company combos). Pages screened via web-fetch: about 30.
+- The Brand Identity: listing read (19 roles, Intern 0); nothing new eligible (Swap already suggested earlier; PHONO, Commercefy, ORO rejected).
+- Suggested 3: Riot Animation Art Intern, Minnesota Star Tribune UX Internship, Barkley Designer. Rejected ~11 (stale, closed, credit-only, UK/Europe). Most other hits were already on the board.
+- Unread (client errors, not recorded): Databricks employbl, Gameloft cinematic intern, GC Epic concept intern, Disney FX VFX, ASM Global 2185613, ripplematch 8353900002.
+- Board published as Version 317 (1797598692-d59c).

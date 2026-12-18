@@ -96,10 +96,10 @@
  },
  "https://job-boards.greenhouse.io/klaviyocampus/jobs/7450342003": {
   "company": "Klaviyo",
-  "title": "Product Design Intern (Summer 2026)",
+  "title": "Product Design Intern",
   "decision": "rejected",
-  "reason": "past term (Summer 2026)",
-  "date": "2026-11-13"
+  "date": "2026-12-18",
+  "reason": "stale (page says Summer 2026)"
  },
  "https://job-boards.greenhouse.io/sigmacomputing/jobs/7630663003": {
   "company": "Sigma Computing",
@@ -602,10 +602,10 @@
  },
  "https://the-brandidentity.com/jobs/roles/phono-sounds/midweight-graphic-motion-designer-freelance-2": {
   "company": "PHONO SOUNDS",
-  "title": "Midweight Graphic & Motion Designer (Freelance)",
+  "title": "Midweight Graphic & Motion Designer",
   "decision": "rejected",
-  "date": "2026-12-03",
-  "reason": "midweight, ideally 3 yrs; UK label"
+  "date": "2026-12-18",
+  "reason": "mid-weight, ~3 yrs, freelance"
  },
  "https://the-brandidentity.com/jobs/roles/fieldwork/lead-designer-data-visualization": {
   "company": "Fieldwork",
@@ -657,11 +657,11 @@
   "reason": "mid/senior"
  },
  "https://the-brandidentity.com/jobs/roles/commercefy-ltd/web-designer": {
-  "company": "Commercefy Ltd",
+  "company": "Commercefy",
   "title": "Web Designer",
   "decision": "rejected",
-  "date": "2026-12-03",
-  "reason": "Remote – UK only"
+  "date": "2026-12-18",
+  "reason": "UK only"
  },
  "https://the-brandidentity.com/jobs/roles/hollywood-secret-service/senior-creative-designer": {
   "company": "Hollywood Secret Service",
@@ -755,8 +755,8 @@
   "company": "ORO LABS",
   "title": "Head of Brand & Culture",
   "decision": "rejected",
-  "date": "2026-12-03",
-  "reason": "head-level; Remote – Europe only"
+  "date": "2026-12-18",
+  "reason": "6-12 yrs, Europe, not design"
  },
  "https://the-brandidentity.com/jobs/roles/public/senior-brand-designer-contract": {
   "company": "Public",
@@ -1221,5 +1221,65 @@
   "title": "2027 Product Designer Intern",
   "decision": "suggested",
   "date": "2026-12-11"
+ },
+ "https://www.riotgames.com/en/work-with-us/job/8356855/animation-art-intern-summer-2027-los-angeles-usa": {
+  "company": "Riot Games",
+  "title": "Animation Art Intern - Summer 2027",
+  "decision": "suggested",
+  "date": "2026-12-18"
+ },
+ "https://designproject.io/jobs/user-experience-ux-internship-summer-2027-at-the-minnesota-star-tribune-q1homr": {
+  "company": "The Minnesota Star Tribune",
+  "title": "UX Internship Summer 2027",
+  "decision": "suggested",
+  "date": "2026-12-18"
+ },
+ "https://job-boards.greenhouse.io/barkley/jobs/4205254004": {
+  "company": "Barkley",
+  "title": "Designer",
+  "decision": "suggested",
+  "date": "2026-12-18"
+ },
+ "https://careers.playstation.com/environment-art-intern-undergraduate/job/5686056004": {
+  "company": "Sony/Insomniac",
+  "title": "Environment Art Intern",
+  "decision": "rejected",
+  "date": "2026-12-18",
+  "reason": "term unclear, stale graduation window"
+ },
+ "https://gamejobs.co/UI-Artist-Intern-Undergraduate-at-Insomniac-Games": {
+  "company": "Insomniac Games",
+  "title": "UI Artist Intern",
+  "decision": "rejected",
+  "date": "2026-12-18",
+  "reason": "stale, 1 year old"
+ },
+ "https://www.teamworkonline.com/baseball-jobs/minorleaguebaseballjobs/bethesda-big-train-jobs/graphic-design-marketing-fellowship-2185732": {
+  "company": "Bethesda Big Train",
+  "title": "Graphic Design/Marketing Fellowship",
+  "decision": "rejected",
+  "date": "2026-12-18",
+  "reason": "closed"
+ },
+ "https://www.teamworkonline.com/other-sports-jobs/mlv-jobs/mlv-orlando-jobs/graphic-design-creative-services-intern-2177574": {
+  "company": "Orlando Valkyries",
+  "title": "Graphic Design & Creative Services Intern",
+  "decision": "rejected",
+  "date": "2026-12-18",
+  "reason": "college credit only"
+ },
+ "https://www.interndock.com/internships/hdr/design-intern-9131e202-836c-4944-afc4-13262389a53f": {
+  "company": "HDR",
+  "title": "Design Intern",
+  "decision": "rejected",
+  "date": "2026-12-18",
+  "reason": "closed"
+ },
+ "https://www.builtinchicago.org/job/dentsu-summer-experience-program-internships-motion-design/8625576": {
+  "company": "dentsu",
+  "title": "Summer Experience Motion Design",
+  "decision": "rejected",
+  "date": "2026-12-18",
+  "reason": "removed Mar 2026, deadline passed"
  }
 }
