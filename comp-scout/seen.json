@@ -46,7 +46,7 @@
  },
  "IxDA|Interaction Awards": {
   "result": "stale",
-  "reason": "presented 2012–2024, no next edition announced",
+  "reason": "presented 2012\u20132024, no next edition announced",
   "date": "2026-11-08"
  },
  "Runway|AI Film Festival": {
@@ -251,7 +251,7 @@
  },
  "CTN Animation eXpo": {
   "result": "rejected",
-  "reason": "couldn't confirm on organizer site (blocked); Nov 19–22, 2026 per Visit Burbank; recheck",
+  "reason": "couldn't confirm on organizer site (blocked); Nov 19\u201322, 2026 per Visit Burbank; recheck",
   "date": "2026-11-08"
  },
  "IxDA|Interaction conference": {
@@ -731,7 +731,7 @@
  },
  "https://atypi.org/2026/11/27/atypi-2027-beijing/": {
   "result": "suggested",
-  "reason": "date update for atypi-annual-conference (Oct 20–24, 2027, Beijing)",
+  "reason": "date update for atypi-annual-conference (Oct 20\u201324, 2027, Beijing)",
   "date": "2026-12-03"
  },
  "https://www.webbyawards.com/eligibility-and-guidelines/#31st": {
@@ -741,7 +741,7 @@
  },
  "https://developer.apple.com/swift-student-challenge/": {
   "result": "suggested",
-  "reason": "2027 update proposed: any Apple platform, individual only, Feb 8–28",
+  "reason": "2027 update proposed: any Apple platform, individual only, Feb 8\u201328",
   "date": "2026-12-03"
  },
  "https://stellic.com/pathfinders": {
@@ -751,12 +751,12 @@
  },
  "https://chi2027.acm.org/": {
   "result": "rejected",
-  "reason": "CHI 2027 (Pittsburgh, May 10–14) lists no Student Design Competition; only a Student Research Competition",
+  "reason": "CHI 2027 (Pittsburgh, May 10\u201314) lists no Student Design Competition; only a Student Research Competition",
   "date": "2026-12-04"
  },
  "https://tei.acm.org/2027/call-for-papers.html": {
   "result": "rejected",
-  "reason": "TEI 2027 (Jan 24–27) has no Student Design Challenge in its call",
+  "reason": "TEI 2027 (Jan 24\u201327) has no Student Design Challenge in its call",
   "date": "2026-12-04"
  },
  "https://iida.org/submissions/2027-iida-student-design-competition": {
@@ -783,5 +783,45 @@
   "result": "rejected",
   "reason": "campus-only event",
   "date": "2026-12-11"
+ },
+ "SEGD Global Design Awards 2027": {
+  "result": "suggested",
+  "reason": "dates confirmed Jan 31 / Feb 28 / Mar 15, 2027; proposal added",
+  "date": "2026-12-25"
+ },
+ "Core77 Design Awards 2027": {
+  "result": "suggested",
+  "reason": "dates and fees confirmed; proposal added",
+  "date": "2026-12-25"
+ },
+ "Society of Illustrators Student Scholarship call": {
+  "result": "stale",
+  "reason": "page shows 2024 edition only",
+  "date": "2026-12-25"
+ },
+ "Student Academy Awards": {
+  "result": "stale",
+  "reason": "page shows 2026 edition only (closed Apr 26, 2026)",
+  "date": "2026-12-25"
+ },
+ "Creative Conscience Awards": {
+  "result": "stale",
+  "reason": "2025-26 edition only",
+  "date": "2026-12-25"
+ },
+ "Stellic Pathfinders": {
+  "result": "stale",
+  "reason": "summer 2026 edition only",
+  "date": "2026-12-25"
+ },
+ "GDUSA Digital Design Awards": {
+  "result": "stale",
+  "reason": "2025 edition (deadline Feb 27, 2026)",
+  "date": "2026-12-25"
+ },
+ "Webby Awards entries": {
+  "result": "stale",
+  "reason": "entries closed; 31st edition opens Sept 15, no deadlines shown",
+  "date": "2026-12-25"
  }
 }

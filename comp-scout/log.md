@@ -129,3 +129,9 @@ One entry per run, newest at the bottom.
 - Dates: 9 searches and 10 organizer pages. 0 proposals. SEGD 2027 entry portal opens Dec 15 (no deadline posted yet): check next run. Stanford Longevity closed Dec 1, next cycle not posted. GDUSA AGDA closed Nov 13. Society of Illustrators call page still shows 2024; Stellic still shows summer 2026.
 - New entries: 15 searches. 0 suggestions. Rejected 6 (interior or architecture, engineering, campus-only).
 - Problems: WebFetch permission prompts went unanswered (PROVENANCE_REQUIRED) for 10 pages: National Student Show rules, Infected By Art, LibArt, PRINT Awards, GLITCH, SND, TDK Awards, World Illustration Awards, Dieline rates, CreativeMornings KC. No Gmail connector.
+
+## 2026-12-25 (Fri, combined scheduled run; ISO week 52, even → ran)
+- Board loaded (version 1796400889-1515): 135 listings, nothing waiting.
+- Dates: 2 proposals. SEGD 2027 confirmed on the awards portal (Jan 31 / Feb 28 / Mar 15, 2027). Core77 2027 confirmed on its pricing page (early bird Jan 29 $70, regular Mar 5 $85, final Apr 2 $110 for students). Still last cycle only: Society of Illustrators (2024 page), Student Academy Awards (2026), Creative Conscience (2025-26), Stellic Pathfinders (summer 2026), GDUSA Digital (2025), Webby (entries closed; 31st edition opens Sept 15). UX Design Awards Spring 2027: designboom page and organizer page couldn't be read, so no proposal. Lumen Prize on the board is a different program from Elon's Lumen Prize (Elon students only), not changed.
+- New entries: 8 searches. 0 suggestions; hits (Wege Prize, RESNA, iF Student Award, Graphis New Talent, ITFS, Annecy) were already on the board; IIDA and Usabilithon rejected earlier.
+- Published version 1798203669-f7e9, no conflict.

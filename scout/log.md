@@ -117,3 +117,11 @@ One entry per Friday run, newest at the bottom.
 - Suggested 3: Riot Animation Art Intern, Minnesota Star Tribune UX Internship, Barkley Designer. Rejected ~11 (stale, closed, credit-only, UK/Europe). Most other hits were already on the board.
 - Unread (client errors, not recorded): Databricks employbl, Gameloft cinematic intern, GC Epic concept intern, Disney FX VFX, ASM Global 2185613, ripplematch 8353900002.
 - Board published as Version 317 (1797598692-d59c).
+
+## 2026-12-25 (Fri, combined scheduled run; ISO week 52 → group A, even-week searches)
+- Board loaded (version 1797618892-6713): 308 listings, nothing waiting. Archived 1 expired: Timberland Associate Designer - Footwear (deadline Dec 18). MJH Jr. Graphic Designer, Rogue Fitness Junior GD and Infinity Consumer Products GD (rolling, older than 60 days) were not re-checked (Workday pages blocked earlier; Infinity link is a contact page); left published.
+- Searches: about 38 WebSearch (2 Brand Identity/TeamWork-related extended, 5 TeamWork, 3 GameCompanies, 12 broad, 12 group A/repeat company combos, 2 employer-page lookups). Pages screened via web-fetch: about 35.
+- The Brand Identity: listing read (24 roles, 1 Intern, a non-design business development role); no new eligible role (Swap already on board; PHONO, ORO rejected earlier). TeamWork: nothing new passes (Orlando Pirates unpaid, Orlando Valkyries credit only; others closed). GameCompanies: Gameloft and Epic pages returned client errors, unread.
+- Suggested 5: St. Louis CITY SC UX Design Intern, Disney UX Design Intern (Glendale), Milwaukee Bucks Graphic Design Intern, Ibotta Product Design Intern, Adobe 2027 Intern - Product Designer. Rejected ~6 (unpaid, credit only, stale, admin-heavy, duplicate).
+- Not opened (client errors, retry): Disney FX Design & VFX Spring 2027, Gameloft cinematic intern, Epic concept artist intern.
+- Board published as version 1798203270-bbe2; public index.html synced with sync_site.py (output size normal).
