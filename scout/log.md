@@ -125,3 +125,12 @@ One entry per Friday run, newest at the bottom.
 - Suggested 5: St. Louis CITY SC UX Design Intern, Disney UX Design Intern (Glendale), Milwaukee Bucks Graphic Design Intern, Ibotta Product Design Intern, Adobe 2027 Intern - Product Designer. Rejected ~6 (unpaid, credit only, stale, admin-heavy, duplicate).
 - Not opened (client errors, retry): Disney FX Design & VFX Spring 2027, Gameloft cinematic intern, Epic concept artist intern.
 - Board published as version 1798203270-bbe2; public index.html synced with sync_site.py (output size normal).
+
+## 2027-01-01 (Fri, combined scheduled run; ISO week 53 → group B, odd-week searches)
+- Part B (competitions board) skipped: ISO week 53 is odd (Sept–Mar runs on even weeks).
+- Board loaded (version 1798559896-69c6): 317 listings, nothing waiting. Archived 5 expired: Dimensional Innovations UI/UX Design Intern and Design Intern, St. Jude Visual Arts Graphic Design Internship, B&H Publishing Summer Internship (all deadline Dec 31), Morningstar Design Internship (Dec 25). Rolling jobs older than 60 days (MJH, Rogue, Infinity, Under Armour, Databricks, TikTok AI) not re-checked: fetches blocked; left published.
+- Searches: about 24 WebSearch (Brand Identity 2, TeamWork 4, GameCompanies 2, broad 7, odd-week 5, company combos 4). Pages screened via web-fetch: 13.
+- The Brand Identity: 19 roles read; nothing eligible (Swap already on board, EVU roles not design, BD85BD85 mid/senior).
+- Suggested 1: Zoox Industrial Design Intern [Summer 2027]. Rejected ~5 (deadline passed, employer unknown, not design, mid/senior). Most hits were already on the board or seen.
+- Unread (client errors): Disney FX Spring 2027, Epic concept artist intern, Gameloft cinematic intern, Garmin ID intern (redirect).
+- Board published as 1798808226-ee9f; index.html synced.
